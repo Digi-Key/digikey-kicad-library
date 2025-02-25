@@ -1,7 +1,7 @@
 (footprint "SOT-353"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at -0.025 -3.375 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "f0c07ffb-2af6-429b-95e5-62bbb461666a")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -266,36 +256,37 @@
 	(pad "1" smd rect
 		(at -0.95 1.35)
 		(size 0.6 1.05)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "9618e4ab-c2a6-46a6-b017-6728ad36c1c8")
 	)
 	(pad "2" smd rect
 		(at 0 1.35)
 		(size 0.6 1.05)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "f28289b1-e53b-4a43-85de-271a249d65c4")
 	)
 	(pad "3" smd rect
 		(at 0.95 1.35)
 		(size 0.6 1.05)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "31c40e42-d055-4eff-8d02-5209ad7a964c")
 	)
 	(pad "4" smd rect
 		(at 0.95 -1.35)
 		(size 0.6 1.05)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "2bdfd7ec-3d24-4383-809a-26cdb88f454c")
 	)
 	(pad "5" smd rect
 		(at -0.95 -1.35)
 		(size 0.6 1.05)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "cf4812d8-2135-4180-9f69-6eda2d4696e8")
 	)
+	(embedded_fonts no)
 )

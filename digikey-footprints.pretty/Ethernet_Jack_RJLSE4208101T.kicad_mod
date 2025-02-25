@@ -1,7 +1,7 @@
 (footprint "Ethernet_Jack_RJLSE4208101T"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://www.amphenolcanada.com/ProductSearch/drawings/AC/RJLSE4X0XX01X.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "495e9345-c06a-4e22-b636-b0a8efca222e")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -267,61 +257,62 @@
 	(pad "1" smd rect
 		(at -4.45 -8.39)
 		(size 0.64 4.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "0a40ae85-5b46-4e5c-be4c-73c0ba5145ab")
 	)
 	(pad "2" smd rect
 		(at -3.18 -8.39)
 		(size 0.64 4.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "52d9c83c-70cd-419c-9a65-b8aeef6b8369")
 	)
 	(pad "3" smd rect
 		(at -1.91 -8.39)
 		(size 0.64 4.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "605b6740-d1df-462d-8c25-850039dff639")
 	)
 	(pad "4" smd rect
 		(at -0.64 -8.39)
 		(size 0.64 4.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "51a38dda-34e6-4b48-a190-ec0cae41eee2")
 	)
 	(pad "5" smd rect
 		(at 0.63 -8.39)
 		(size 0.64 4.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "304ac0d5-4c41-48a2-804c-c7757228bac5")
 	)
 	(pad "6" smd rect
 		(at 1.9 -8.39)
 		(size 0.64 4.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "76d8f02e-5d4e-4389-87ea-d09f6eda2038")
 	)
 	(pad "7" smd rect
 		(at 3.17 -8.39)
 		(size 0.64 4.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e707f50a-ce4f-421f-840b-e83428cdaf1b")
 	)
 	(pad "8" smd rect
 		(at 4.44 -8.39)
 		(size 0.64 4.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b120c785-f0b5-4c40-835c-9bf2a43b6962")
 	)
 	(pad "9" smd rect
 		(at -6.35 2.675)
 		(size 2.54 5.21)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "1ca3d7f3-9c3b-4fc9-b05a-645795137509")
 	)
 	(pad "9" smd rect
 		(at 6.35 2.575)
 		(size 2.54 5.21)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "97c804fe-7783-4923-87d2-f460b3bc71c8")
 	)
+	(embedded_fonts no)
 )

@@ -1,7 +1,7 @@
 (footprint "SC-74"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://assets.nexperia.com/documents/data-sheet/IP4220CZ6.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "6e6cd79c-f611-441a-8f01-432b14ff4f1e")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -267,37 +257,38 @@
 	(pad "1" smd rect
 		(at -1.2 -0.95)
 		(size 0.8 0.55)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "28cb710d-192c-4586-b993-4b96f9d1072c")
 	)
 	(pad "2" smd rect
 		(at -1.2 0)
 		(size 0.8 0.55)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5a666887-3387-4a22-8ba7-7f467a57302c")
 	)
 	(pad "3" smd rect
 		(at -1.2 0.95)
 		(size 0.8 0.55)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "0eb173c8-f6ac-48a6-b364-e0b31015aa77")
 	)
 	(pad "4" smd rect
 		(at 1.2 0.95)
 		(size 0.8 0.55)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "86eb8333-7fdb-4882-b611-24478ee0ff6d")
 	)
 	(pad "5" smd rect
 		(at 1.2 0)
 		(size 0.8 0.55)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5695479b-8575-4194-9348-3db3431af6b6")
 	)
 	(pad "6" smd rect
 		(at 1.2 -0.95)
 		(size 0.8 0.55)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e044755a-9a1d-4c72-b0c8-c496ea247993")
 	)
+	(embedded_fonts no)
 )

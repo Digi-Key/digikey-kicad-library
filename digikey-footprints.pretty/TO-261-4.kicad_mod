@@ -1,7 +1,7 @@
 (footprint "TO-261-4"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://cds.linear.com/docs/en/datasheet/3092fc.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "90c1171e-cf4b-4b3f-bbb2-34ee6b01687f")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -247,25 +237,26 @@
 	(pad "1" smd rect
 		(at -3.15 -2.286)
 		(size 1.5 1)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "73e18b6a-fcda-4b7b-887d-78f4e641f3f5")
 	)
 	(pad "2" smd rect
 		(at -3.15 0)
 		(size 1.5 1)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b0bafb8f-0a67-4b16-a857-b01ac9f1228a")
 	)
 	(pad "3" smd rect
 		(at -3.15 2.286)
 		(size 1.5 1)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e40995e0-c6c5-46c8-85c9-8e51c8c5e66a")
 	)
 	(pad "4" smd rect
 		(at 3.15 0)
 		(size 1.5 3.28)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "bc8947d7-1f33-43fd-b077-30f6d5ba2138")
 	)
+	(embedded_fonts no)
 )

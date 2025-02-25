@@ -1,7 +1,7 @@
 (footprint "RF_ISM_Module_MRF89XAM9A"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -15.25 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "5a51b858-3a1e-4a54-9d1f-459778c77c66")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -286,73 +276,74 @@
 	(pad "1" smd rect
 		(at -8.89 -0.254)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "966fa790-5cce-4b63-87c6-4713831e49d7")
 	)
 	(pad "2" smd rect
 		(at -8.89 2.286)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "bc55c138-6bcf-405f-9049-fb0f745682cd")
 	)
 	(pad "3" smd rect
 		(at -8.89 4.826)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f673c34a-2eb7-4522-aaa6-7ccdf2850001")
 	)
 	(pad "4" smd rect
 		(at -8.89 7.366)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f8f07d62-0d80-4738-8ad6-fff4c4b8bccb")
 	)
 	(pad "5" smd rect
 		(at -8.89 9.906)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "8eba1975-22af-43c8-a566-cacf6cdfdd6b")
 	)
 	(pad "6" smd rect
 		(at -8.89 12.446)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "71a29b48-860d-4a36-9a28-aa16275320c0")
 	)
 	(pad "7" smd rect
 		(at 8.89 12.446)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "de7b4514-a837-4519-969e-93561394c40a")
 	)
 	(pad "8" smd rect
 		(at 8.89 9.906)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f2ac4db7-205c-4546-8ade-98a0d7fca0c2")
 	)
 	(pad "9" smd rect
 		(at 8.89 7.366)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "77c093cd-4039-4ddc-8f6d-b01a9d4bb95b")
 	)
 	(pad "10" smd rect
 		(at 8.89 4.826)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "d97f98c5-b59e-42f2-add8-7ed30487f7f9")
 	)
 	(pad "11" smd rect
 		(at 8.89 2.286)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f29236cc-bc30-487d-8115-10dc600c8f57")
 	)
 	(pad "12" smd rect
 		(at 8.89 -0.254)
 		(size 2.032 2.032)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "02632285-6630-4f2c-8a8f-311ab5c63a8b")
 	)
+	(embedded_fonts no)
 )

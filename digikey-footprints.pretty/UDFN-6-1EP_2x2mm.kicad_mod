@@ -1,7 +1,7 @@
 (footprint "UDFN-6-1EP_2x2mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://datasheets.maximintegrated.com/en/ds/MAX44009.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "d350b4a5-05a6-41f8-a8f6-407cfed59d76")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -257,43 +247,44 @@
 	(pad "1" smd rect
 		(at -0.925 -0.65)
 		(size 0.48 0.36)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "22b9761a-0b90-43bd-a123-ec39857ef759")
 	)
 	(pad "2" smd rect
 		(at -0.925 0)
 		(size 0.48 0.36)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "acde6f95-118f-4b98-8a85-92cd9fd14a73")
 	)
 	(pad "3" smd rect
 		(at -0.925 0.65)
 		(size 0.48 0.36)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "d9f31d14-8bbf-46e4-aea7-68dae89be8a0")
 	)
 	(pad "4" smd rect
 		(at 0.925 0.65)
 		(size 0.49 0.36)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "8c1f45ac-f39c-4961-b0f0-d53bdc1ac2b3")
 	)
 	(pad "5" smd rect
 		(at 0.925 0)
 		(size 0.48 0.36)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "ff699521-227d-4aa8-8b2b-b33b2f9fe5b6")
 	)
 	(pad "6" smd rect
 		(at 0.925 -0.65)
 		(size 0.48 0.36)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "94f904d1-f420-488f-aea1-04f46928d9af")
 	)
 	(pad "7" smd rect
 		(at 0 0)
 		(size 0.71 1.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "14300ab9-096d-4b08-996e-03355bfbd570")
 	)
+	(embedded_fonts no)
 )

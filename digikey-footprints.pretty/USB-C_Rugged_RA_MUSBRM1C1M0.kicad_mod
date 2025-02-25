@@ -1,7 +1,7 @@
 (footprint "USB-C_Rugged_RA_MUSBRM1C1M0"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://www.amphenolcanada.com/ProductSearch/Drawings/AC/MUSBRM1C1XX.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "4bb526eb-0f40-4c06-8b87-55deaa967a22")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -460,4 +450,5 @@
 		(remove_unused_layers no)
 		(uuid "f570d631-0ba7-4e35-9edb-6c23f53f119b")
 	)
+	(embedded_fonts no)
 )

@@ -1,7 +1,7 @@
 (footprint "UFDFN-6_1.45x1mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -1.66 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "946a49f3-d566-42d7-84f1-4088c80c36e2")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -246,43 +236,44 @@
 	(pad "1" smd rect
 		(at -0.5 0.39)
 		(size 0.3 0.52)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
 		(uuid "e835e8d3-0873-4b2c-8bd8-6d6b3928d3c8")
 	)
 	(pad "2" smd rect
 		(at 0 0.375)
 		(size 0.3 0.49)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
 		(uuid "432a4c85-9ffd-4e1a-be73-133117640eb4")
 	)
 	(pad "3" smd rect
 		(at 0.5 0.375)
 		(size 0.3 0.49)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
 		(uuid "3a634de7-8ea0-4a20-a952-f21d668c0771")
 	)
 	(pad "4" smd rect
 		(at 0.5 -0.375)
 		(size 0.3 0.49)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
 		(uuid "0d29438f-11e3-4345-9ae1-0285df12dc09")
 	)
 	(pad "5" smd rect
 		(at 0 -0.375)
 		(size 0.3 0.49)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
 		(uuid "82cd48e9-673b-445b-a6b7-494ebd4a92b0")
 	)
 	(pad "6" smd rect
 		(at -0.5 -0.375)
 		(size 0.3 0.49)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.05)
 		(uuid "7d163481-1795-43b3-8532-d7f71577b60a")
 	)
+	(embedded_fonts no)
 )

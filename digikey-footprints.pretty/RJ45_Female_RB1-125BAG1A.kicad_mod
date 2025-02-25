@@ -1,7 +1,7 @@
 (footprint "RJ45_Female_RB1-125BAG1A"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://www.shopwiznet.com/index.php/lanotattachments/download/file/id/95/store/1/")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "106ef6b4-a068-4bba-a60d-4cff0df4f2ed")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -360,4 +350,5 @@
 		(remove_unused_layers no)
 		(uuid "43522d3b-8578-4eaf-9f2f-537cfd02faf4")
 	)
+	(embedded_fonts no)
 )

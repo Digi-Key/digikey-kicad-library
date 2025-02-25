@@ -1,7 +1,7 @@
 (footprint "SMD-4_3.4x2.7mm_P1.8mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://www.fairchildsemi.com/datasheets/QR/QRE1113.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "829ac3aa-bea3-4005-bc47-2677033be9e9")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -257,25 +247,26 @@
 	(pad "1" smd rect
 		(at -0.9 -2)
 		(size 0.79 1.66)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "60d217c2-5543-4550-a0b8-d075ef808f97")
 	)
 	(pad "2" smd rect
 		(at -0.9 2)
 		(size 0.79 1.66)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e55de027-69f0-4e13-b7d1-140c22df96ec")
 	)
 	(pad "3" smd rect
 		(at 0.9 2)
 		(size 0.79 1.66)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "a970c195-678e-4b27-870e-8c79006f6d40")
 	)
 	(pad "4" smd rect
 		(at 0.9 -2)
 		(size 0.79 1.66)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "51b5b937-b286-4cb3-ad72-08044144af77")
 	)
+	(embedded_fonts no)
 )

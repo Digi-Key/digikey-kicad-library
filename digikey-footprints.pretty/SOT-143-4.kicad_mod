@@ -1,7 +1,7 @@
 (footprint "SOT-143-4"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://datasheets.maximintegrated.com/en/ds/MAX6816-MAX6818.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "e5371b20-b9c7-413a-a0b3-313a39b8ade2")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -236,25 +226,26 @@
 	(pad "1" smd rect
 		(at -0.76 1)
 		(size 0.94 1.31)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c65d834a-b651-41c9-82b3-1aac4fe268a9")
 	)
 	(pad "2" smd rect
 		(at 0.96 1)
 		(size 0.55 1.31)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "2e4453ce-dc82-4fbe-be74-1b531cba9122")
 	)
 	(pad "3" smd rect
 		(at 0.96 -1)
 		(size 0.55 1.31)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e02717c8-9e94-47e8-8dae-635cf82d7d80")
 	)
 	(pad "4" smd rect
 		(at -0.96 -1)
 		(size 0.55 1.31)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "a006619d-1e24-4a3a-8940-c9f4af1dc706")
 	)
+	(embedded_fonts no)
 )

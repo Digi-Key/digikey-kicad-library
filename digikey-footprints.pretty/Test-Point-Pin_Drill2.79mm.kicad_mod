@@ -1,7 +1,7 @@
 (footprint "Test-Point-Pin_Drill2.79mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -3.98 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "71558e4c-0dee-4ab4-b5e7-85ec49bdf0ea")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -69,7 +59,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
 		(uuid "f6845afb-12a0-480e-b91c-fa0b766e1aa3")
 	)
@@ -80,7 +70,7 @@
 			(width 0.05)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.CrtYd")
 		(uuid "2f5fe45d-9477-4fdc-a318-aed8dddc5ecd")
 	)
@@ -91,7 +81,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "7ed04a41-8a93-4bb8-92b0-1f42caf39fa9")
 	)
@@ -114,4 +104,5 @@
 		(remove_unused_layers no)
 		(uuid "6c5cf368-55cd-4273-baaa-f95fadb6e364")
 	)
+	(embedded_fonts no)
 )

@@ -1,7 +1,7 @@
 (footprint "SOIC-7-8_W3.9mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -4.91 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "27282aec-49c2-48db-bae2-0ee6ff716490")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -256,43 +246,44 @@
 	(pad "1" smd rect
 		(at -1.905 2.45)
 		(size 0.6 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "9395219a-235c-4c2a-8029-911a74f161ed")
 	)
 	(pad "2" smd rect
 		(at -0.635 2.45)
 		(size 0.6 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "33a4ee7b-ce15-478d-8e90-fafc10881acb")
 	)
 	(pad "4" smd rect
 		(at 1.905 2.45)
 		(size 0.6 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "8bbf0fdb-d3f1-4f31-8db3-c4713074da25")
 	)
 	(pad "5" smd rect
 		(at 1.905 -2.45)
 		(size 0.6 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "972aae10-9b7a-442a-ad8a-4b73d7a924a5")
 	)
 	(pad "6" smd rect
 		(at 0.635 -2.45)
 		(size 0.6 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "dd146571-ea48-4904-98fa-ea2b4bfacc67")
 	)
 	(pad "7" smd rect
 		(at -0.635 -2.45)
 		(size 0.6 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "456607b2-8794-407e-8903-32ff020f6f87")
 	)
 	(pad "8" smd rect
 		(at -1.905 -2.45)
 		(size 0.6 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "0df7eb31-999d-4926-b78d-5bdc72b7880b")
 	)
+	(embedded_fonts no)
 )

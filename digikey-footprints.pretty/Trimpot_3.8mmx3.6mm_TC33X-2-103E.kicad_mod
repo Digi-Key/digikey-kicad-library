@@ -1,7 +1,7 @@
 (footprint "Trimpot_3.8mmx3.6mm_TC33X-2-103E"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://www.bourns.com/docs/Product-Datasheets/TC33.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "7631d103-32fb-4617-bd11-763844ff4239")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -247,19 +237,20 @@
 	(pad "1" smd rect
 		(at -1 1.8)
 		(size 1.2 1.2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "2283b6ca-cddc-401b-9130-3541170be8f0")
 	)
 	(pad "2" smd rect
 		(at 0 -1.45)
 		(size 1.6 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "6db0989e-253d-4854-9349-d9bd1d4c51c6")
 	)
 	(pad "3" smd rect
 		(at 1 1.8)
 		(size 1.2 1.2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c0443a2e-e375-47b9-a11d-e3790edaddee")
 	)
+	(embedded_fonts no)
 )

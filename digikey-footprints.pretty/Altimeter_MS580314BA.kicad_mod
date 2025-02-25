@@ -1,7 +1,7 @@
 (footprint "Altimeter_MS580314BA"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=MS5803-14BA&DocType=Data+Sheet&DocLang=English")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "c199bb68-be52-4f1c-9d4b-327e422a917a")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -267,49 +257,50 @@
 	(pad "1" smd rect
 		(at -2.675 -1.9)
 		(size 2.25 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "326fba72-eb24-483f-b1f5-c25e6a55152f")
 	)
 	(pad "2" smd rect
 		(at -2.675 -0.65)
 		(size 2.25 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c7009c6d-efd2-4e93-87d1-43cb45f684be")
 	)
 	(pad "3" smd rect
 		(at -2.675 0.65)
 		(size 2.25 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "6d60caf0-d1be-4d99-bdf7-e77d82cc1c2c")
 	)
 	(pad "4" smd rect
 		(at -2.675 1.9)
 		(size 2.25 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "3e8527ae-dd72-478e-ba50-c5617d062302")
 	)
 	(pad "5" smd rect
 		(at 2.675 1.9)
 		(size 2.25 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c431613b-7e9b-4d6a-bd05-8f55edce2e52")
 	)
 	(pad "6" smd rect
 		(at 2.675 0.65)
 		(size 2.25 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "cb9ab56b-f084-4add-84ed-aa47d86168f2")
 	)
 	(pad "7" smd rect
 		(at 2.4 -0.65)
 		(size 2.8 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e13dbbd4-922d-49a3-9c42-e1bf02fa67c2")
 	)
 	(pad "8" smd rect
 		(at 2.675 -1.9)
 		(size 2.25 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "27673c7d-cd38-4fd7-9658-a8bcc8eff104")
 	)
+	(embedded_fonts no)
 )

@@ -1,7 +1,7 @@
 (footprint "AS-MLV-P2_9.1x9.1mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -6.24 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "079fc340-3ae6-4e82-a20a-b5d0a38b5838")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -109,7 +99,7 @@
 			(width 0.1)
 			(type solid)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.SilkS")
 		(uuid "bb1eb633-dfc0-4e91-b09a-7fa114ac8b75")
 	)
@@ -251,25 +241,26 @@
 	(pad "1" smd rect
 		(at -4.112 4.112 315)
 		(size 1.75 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f1567f6b-329c-4248-8cd5-6d74dd1ef4fa")
 	)
 	(pad "2" smd rect
 		(at -4.112 -4.112 45)
 		(size 1.75 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "05fffef8-58dc-48e2-9031-38e15264fecb")
 	)
 	(pad "3" smd rect
 		(at 4.112 -4.112 135)
 		(size 1.75 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "627bc197-091b-47f1-9f3b-0067d4ea12b1")
 	)
 	(pad "4" smd rect
 		(at 4.112 4.112 45)
 		(size 1.75 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "14b35af4-4b93-42a1-9af2-0400311ace8a")
 	)
+	(embedded_fonts no)
 )

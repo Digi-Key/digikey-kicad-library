@@ -1,7 +1,7 @@
 (footprint "Switch_Slide_11.6x4mm_SJ-3523-SMT"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 3.375 -5.975 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "35a9aed9-b490-4b96-a6ca-d7b1d174aab2")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -260,19 +250,20 @@
 	(pad "1" smd rect
 		(at -2 3.7)
 		(size 2.2 2.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "192f92e2-0a78-48fa-8e55-066953750819")
 	)
 	(pad "2" smd rect
 		(at 7.4 3.7)
 		(size 2.8 2.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "787ced28-b894-4840-b476-9a012af1ea60")
 	)
 	(pad "3" smd rect
 		(at 0 -3.7)
 		(size 2.2 2.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "aff1f646-a1ab-456d-9ac9-b149f01029b6")
 	)
+	(embedded_fonts no)
 )

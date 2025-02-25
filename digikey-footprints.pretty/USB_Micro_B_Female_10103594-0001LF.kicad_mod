@@ -1,7 +1,7 @@
 (footprint "USB_Micro_B_Female_10103594-0001LF"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://cdn.amphenol-icc.com/media/wysiwyg/files/drawing/10103594.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "a609f55f-ba7b-438d-a258-5c3cb909d071")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -256,37 +246,37 @@
 	(pad "1" smd rect
 		(at -1.3 -2.825)
 		(size 0.4 1.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e53d4281-82eb-4a05-ba36-21d580f2a00f")
 	)
 	(pad "2" smd rect
 		(at -0.65 -2.825)
 		(size 0.4 1.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "33848098-6baa-4a2c-8e6e-71be7f312104")
 	)
 	(pad "3" smd rect
 		(at 0 -2.825)
 		(size 0.4 1.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "4463ff2f-845e-4749-8242-f001c8a8df08")
 	)
 	(pad "4" smd rect
 		(at 0.65 -2.825)
 		(size 0.4 1.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "255edab8-5fff-4014-b4d1-9175b8e6258c")
 	)
 	(pad "5" smd rect
 		(at 1.3 -2.825)
 		(size 0.4 1.75)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "e2574736-ca1f-40a2-8e42-c66a8762514b")
 	)
 	(pad "SH" smd rect
 		(at -2.99 -1.71)
 		(size 1.825 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "340e78bd-852f-4523-aaf7-02d6c6b44e58")
 	)
 	(pad "SH" thru_hole rect
@@ -312,13 +302,13 @@
 	(pad "SH" smd rect
 		(at -1 0.25)
 		(size 1.425 2.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "16216893-3eac-428f-8935-b3a2face898a")
 	)
 	(pad "SH" smd rect
 		(at 1 0.25)
 		(size 1.425 2.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "811ac6d5-5597-416f-8b3b-6c2901f06645")
 	)
 	(pad "SH" thru_hole oval
@@ -344,7 +334,8 @@
 	(pad "SH" smd rect
 		(at 2.99 -1.71)
 		(size 1.825 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b9b89283-ca68-47e8-97e6-0930a76112ba")
 	)
+	(embedded_fonts no)
 )

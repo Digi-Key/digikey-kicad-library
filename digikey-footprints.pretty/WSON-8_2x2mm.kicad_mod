@@ -1,7 +1,7 @@
 (footprint "WSON-8_2x2mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://www.ti.com/lit/ds/symlink/drv8837.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "3df4d9d4-c7cb-47af-9c1d-a49dcd890fff")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -247,56 +237,56 @@
 	(pad "1" smd rect
 		(at -0.75 0.95)
 		(size 0.28 0.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "8299a198-46bb-4cf1-b360-f5ebb46e40f8")
 	)
 	(pad "2" smd rect
 		(at -0.25 0.95)
 		(size 0.28 0.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "e9c28b20-18fb-4599-80ad-beb67d70d164")
 	)
 	(pad "3" smd rect
 		(at 0.25 0.95)
 		(size 0.28 0.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "3f30b482-3c67-46f5-b862-2260eefc7102")
 	)
 	(pad "4" smd rect
 		(at 0.75 0.95)
 		(size 0.28 0.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "839555fe-be15-45b1-a562-87b5cb25aa21")
 	)
 	(pad "5" smd rect
 		(at 0.75 -0.95)
 		(size 0.28 0.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "d45a9c37-c2e4-45bd-8c80-f967624eb2e7")
 	)
 	(pad "6" smd rect
 		(at 0.25 -0.95)
 		(size 0.28 0.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "ebf8cf32-6802-433e-975f-df86cf590c88")
 	)
 	(pad "7" smd rect
 		(at -0.25 -0.95)
 		(size 0.28 0.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "587242d1-cf01-4127-9a8f-0f8cbdb0f6e6")
 	)
 	(pad "8" smd rect
 		(at -0.75 -0.95)
 		(size 0.28 0.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.07)
 		(uuid "959e7482-f8bb-4b61-8798-b35120b71dba")
 	)
@@ -312,7 +302,7 @@
 	(pad "9" smd rect
 		(at 0 0)
 		(size 1.6 0.9)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "788ebca5-5779-4d1b-82b5-663daf2ce8c2")
 	)
 	(pad "9" thru_hole circle
@@ -324,4 +314,5 @@
 		(solder_mask_margin 0.0001)
 		(uuid "35f63c6d-bcbd-4760-9f72-4c84495510f0")
 	)
+	(embedded_fonts no)
 )

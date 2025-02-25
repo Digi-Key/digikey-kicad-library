@@ -1,7 +1,7 @@
 (footprint "Humidity_SHT15"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Sensirion_Humidity_Sensors_SHT1x_Datasheet_V5.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "09d2c4a5-b6ed-434d-a449-97c2aa0ce384")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -398,49 +388,50 @@
 	(pad "1" smd rect
 		(at -2.64 -1.905)
 		(size 1.8 0.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "15b7fb64-c9f1-442d-a45c-79d0d098ec68")
 	)
 	(pad "2" smd rect
 		(at -2.64 -0.635)
 		(size 1.8 0.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "809a8836-35e4-4396-9fa7-cb7fa2c29157")
 	)
 	(pad "3" smd rect
 		(at -2.64 0.635)
 		(size 1.8 0.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "8fa6b1b7-3569-4463-874d-38ea94b5a235")
 	)
 	(pad "4" smd rect
 		(at -2.64 1.905)
 		(size 1.8 0.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5a96805c-423c-4f5a-8380-4d00524f20e6")
 	)
 	(pad "5" smd rect
 		(at 2.64 1.905)
 		(size 1.8 0.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "3f049876-62f0-4395-8b8d-a15ffe3aa829")
 	)
 	(pad "6" smd rect
 		(at 2.64 0.635)
 		(size 1.8 0.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "26db7095-1c6f-4927-a030-66d9dc878908")
 	)
 	(pad "7" smd rect
 		(at 2.64 -0.635)
 		(size 1.8 0.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c919b3db-33b2-4700-854b-f96a6da71d58")
 	)
 	(pad "8" smd rect
 		(at 2.64 -1.905)
 		(size 1.8 0.8)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f93d760a-48aa-4657-af47-44e2828a6b84")
 	)
+	(embedded_fonts no)
 )

@@ -1,7 +1,7 @@
 (footprint "Switch_Tactile_SMD_6x6mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at -0.03 -4.69 0)
@@ -25,18 +25,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "1ded92b4-af3b-433e-8013-66f020432159")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -46,6 +34,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -58,6 +47,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -276,25 +266,26 @@
 	(pad "1" smd rect
 		(at -4.55 -2.25 270)
 		(size 1.4 2.1)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c30e6cd4-1177-4c5c-9d03-49402f0bf03b")
 	)
 	(pad "2" smd rect
 		(at 4.55 -2.25 270)
 		(size 1.4 2.1)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "4531be3c-9b5b-4cc6-b116-7ff10648e60b")
 	)
 	(pad "3" smd rect
 		(at -4.55 2.25 270)
 		(size 1.4 2.1)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5630622f-e5e1-4c02-abb9-7fad3582ba26")
 	)
 	(pad "4" smd rect
 		(at 4.55 2.25 270)
 		(size 1.4 2.1)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b0e552db-3ddf-4817-bcbf-cba0bcfc178d")
 	)
+	(embedded_fonts no)
 )

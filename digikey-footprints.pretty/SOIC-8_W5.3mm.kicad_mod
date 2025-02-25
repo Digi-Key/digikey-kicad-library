@@ -1,7 +1,7 @@
 (footprint "SOIC-8_W5.3mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2586-AVR-8-bit-Microcontroller-ATtiny25-ATtiny45-ATtiny85_Datasheet-Summary.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "17c1507e-8b1a-4787-af14-6e5802f23464")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -247,49 +237,50 @@
 	(pad "1" smd rect
 		(at -2.465 -1.905)
 		(size 1.6 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "25f0f78f-a1e0-4d40-9db4-9a175b6c3746")
 	)
 	(pad "2" smd rect
 		(at -2.465 -0.635)
 		(size 1.6 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "9744e3c1-69f6-4b66-942e-23e170239332")
 	)
 	(pad "3" smd rect
 		(at -2.465 0.635)
 		(size 1.6 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "58ad34b5-95d3-4cc7-802f-c26ace756094")
 	)
 	(pad "4" smd rect
 		(at -2.465 1.905)
 		(size 1.6 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "d4638147-0d4a-4e52-bc68-c2a012f623ea")
 	)
 	(pad "5" smd rect
 		(at 2.465 1.905)
 		(size 1.6 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "a801252a-ef45-46ca-9471-62e0723f79b1")
 	)
 	(pad "6" smd rect
 		(at 2.465 0.635)
 		(size 1.6 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "cf1c0182-e3c9-4f51-9ad0-5ff860fc87bd")
 	)
 	(pad "7" smd rect
 		(at 2.465 -0.635)
 		(size 1.6 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "26bbea0a-a5df-4d1d-b101-fe6a6048e15f")
 	)
 	(pad "8" smd rect
 		(at 2.465 -1.905)
 		(size 1.6 0.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "ea90de0b-4ea9-4acb-93e6-2033111714b0")
 	)
+	(embedded_fonts no)
 )

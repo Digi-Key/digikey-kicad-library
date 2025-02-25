@@ -1,7 +1,7 @@
 (footprint "SMD-4_4.6x7.62mm_P2.54mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LTV-816_826_846.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "a1c23f4a-6ed1-4575-8b1c-53e0be77e19f")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -257,25 +247,26 @@
 	(pad "1" smd rect
 		(at -4.5 -1.27)
 		(size 1.3 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "a34371bb-a7e0-43ae-a0f1-ceb37728567f")
 	)
 	(pad "2" smd rect
 		(at -4.5 1.27)
 		(size 1.3 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "2bb5d362-da0c-4029-9963-5b246bce8ce3")
 	)
 	(pad "3" smd rect
 		(at 4.5 1.27)
 		(size 1.3 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5e0bebda-4e96-49ce-a77a-b793b5d1c8f0")
 	)
 	(pad "4" smd rect
 		(at 4.5 -1.27)
 		(size 1.3 1.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f0ab5ed1-0e6e-4403-86a2-30682fec8afe")
 	)
+	(embedded_fonts no)
 )

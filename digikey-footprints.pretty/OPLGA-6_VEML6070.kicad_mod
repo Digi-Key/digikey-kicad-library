@@ -1,7 +1,7 @@
 (footprint "OPLGA-6_VEML6070"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://www.vishay.com/docs/84277/veml6070.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "1d6d24c0-2b36-4711-8b45-5428c47e61b9")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -257,37 +247,38 @@
 	(pad "1" smd rect
 		(at -1.075 -0.6)
 		(size 1 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "d87a2356-3423-4b6e-996e-e1661679ba69")
 	)
 	(pad "2" smd rect
 		(at -1.075 0)
 		(size 1 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b338de61-9bd1-43c5-9f7c-bdcd554db048")
 	)
 	(pad "3" smd rect
 		(at -1.075 0.6)
 		(size 1 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "80a0a46a-14e1-49a0-b680-e2035e0fd90f")
 	)
 	(pad "4" smd rect
 		(at 1.075 0.6)
 		(size 1 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "7d31e20a-0083-4b89-aff1-c0f56b83a22d")
 	)
 	(pad "5" smd rect
 		(at 1.075 0)
 		(size 1 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "846ccea3-7c70-4b1d-9cb1-5c64efe87ebb")
 	)
 	(pad "6" smd rect
 		(at 1.075 -0.6)
 		(size 1 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "6f73d0c1-4ec0-41e5-a58d-483332aa91e5")
 	)
+	(embedded_fonts no)
 )

@@ -1,7 +1,7 @@
 (footprint "TO-253-4"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://www.digikey.com/products/en?keywords=1727-3884-1")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "9b98f4d6-792f-40aa-9904-8ca1c94de576")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -267,25 +257,26 @@
 	(pad "1" smd rect
 		(at -1 -0.75)
 		(size 0.7 1)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "79d8e632-5148-42c3-9a80-b8f7ff485923")
 	)
 	(pad "2" smd rect
 		(at -1 0.95)
 		(size 0.7 0.6)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "71cf4951-58f1-454a-9b26-92a2e131ea01")
 	)
 	(pad "3" smd rect
 		(at 1 0.95)
 		(size 0.7 0.6)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "dda82164-3a77-4b82-b09f-345883c10418")
 	)
 	(pad "4" smd rect
 		(at 1 -0.95)
 		(size 0.7 0.6)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "07c6545d-3272-4dba-9d50-d63bacd42682")
 	)
+	(embedded_fonts no)
 )

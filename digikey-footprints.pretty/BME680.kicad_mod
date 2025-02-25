@@ -1,7 +1,7 @@
 (footprint "BME680"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME680-DS001-00.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "16742390-0f40-4ce0-bc29-a1a896e12c27")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -257,57 +247,58 @@
 	(pad "1" smd rect
 		(at -1.2 -1.2)
 		(size 0.4 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1)
 		(uuid "2e64f187-d9ab-4466-b2e7-33727cf8ca1a")
 	)
 	(pad "2" smd rect
 		(at -0.4 -1.2)
 		(size 0.4 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1)
 		(uuid "4f6007cf-81a6-4d5e-9ee2-efc6e4ee0163")
 	)
 	(pad "3" smd rect
 		(at 0.4 -1.2)
 		(size 0.4 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1)
 		(uuid "92e6a18e-718d-4359-8e3d-7d56e1e48a8f")
 	)
 	(pad "4" smd rect
 		(at 1.2 -1.2)
 		(size 0.4 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1)
 		(uuid "c12a3fbf-88e8-4a7f-b8c6-32f3f170e4b9")
 	)
 	(pad "5" smd rect
 		(at 1.2 1.2)
 		(size 0.4 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1)
 		(uuid "1347c67e-0a71-4099-9204-dc7b32d63ff7")
 	)
 	(pad "6" smd rect
 		(at 0.4 1.2)
 		(size 0.4 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1)
 		(uuid "a04f76e0-9d65-4a76-9586-51828ca585f5")
 	)
 	(pad "7" smd rect
 		(at -0.4 1.2)
 		(size 0.4 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1)
 		(uuid "85a02713-8132-4356-8532-1a1a94dce6df")
 	)
 	(pad "8" smd rect
 		(at -1.2 1.2)
 		(size 0.4 0.4)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.1)
 		(uuid "d442cfeb-2b14-4a22-ba3f-76bef6c9bcb4")
 	)
+	(embedded_fonts no)
 )

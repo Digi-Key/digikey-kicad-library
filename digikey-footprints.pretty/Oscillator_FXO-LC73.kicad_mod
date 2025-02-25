@@ -1,7 +1,7 @@
 (footprint "Oscillator_FXO-LC73"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://www.foxonline.com/pdfs/FXO_LC73.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "48a97ff6-8ef7-4b4d-8e01-0f9b7d5098b3")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -257,37 +247,38 @@
 	(pad "1" smd rect
 		(at -2.54 2.1)
 		(size 1.8 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5528572c-bc82-4cea-93db-31be911a3dab")
 	)
 	(pad "2" smd rect
 		(at 0 2.1)
 		(size 1.8 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "6aa75256-6b7a-468e-9e23-25744dd1885a")
 	)
 	(pad "3" smd rect
 		(at 2.54 2.1)
 		(size 1.8 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "25172e2f-0d9f-4420-b478-dde5d1a01e6e")
 	)
 	(pad "4" smd rect
 		(at 2.54 -2.1)
 		(size 1.8 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "fd9b6d79-8b5f-466c-bb23-b16c6fc07504")
 	)
 	(pad "5" smd rect
 		(at 0 -2.1)
 		(size 1.8 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "79320c50-f420-439b-930f-6d0c4d877ac9")
 	)
 	(pad "6" smd rect
 		(at -2.54 -2.1)
 		(size 1.8 2)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "2014a1aa-bf5b-471e-9f12-b2cb3dfae04e")
 	)
+	(embedded_fonts no)
 )

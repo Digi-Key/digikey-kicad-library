@@ -1,7 +1,7 @@
 (footprint "RF_SMA_BoardEdge_142-0701-801"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "https://belfuse.com/resources/Johnson/productinformation/pi-142-0701-801.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "c4c31508-c991-4882-9acc-a89a44a14243")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -157,31 +147,32 @@
 	(pad "1" smd rect
 		(at 0 2.54)
 		(size 2.286 5.08)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "16761822-b249-4af9-bcfe-52d8da9e0574")
 	)
 	(pad "2" smd rect
 		(at -4.3815 2.54)
 		(size 2.413 5.08)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "f0db12b0-bc42-4bf1-b499-ec6eccb20d2a")
 	)
 	(pad "2" smd rect
 		(at -4.3815 2.54)
 		(size 2.413 5.08)
-		(layers "B.Cu" "B.Paste" "B.Mask")
+		(layers "B.Cu" "B.Mask" "B.Paste")
 		(uuid "06a11cba-a544-4d50-a6be-5a88098da7f9")
 	)
 	(pad "2" smd rect
 		(at 4.3815 2.54)
 		(size 2.413 5.08)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "03858340-9815-45b9-b913-a7b7a5025bcd")
 	)
 	(pad "2" smd rect
 		(at 4.3815 2.54)
 		(size 2.413 5.08)
-		(layers "B.Cu" "B.Paste" "B.Mask")
+		(layers "B.Cu" "B.Mask" "B.Paste")
 		(uuid "507c567a-ab37-4233-90f9-66d6114f07f8")
 	)
+	(embedded_fonts no)
 )

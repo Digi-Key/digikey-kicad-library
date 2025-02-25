@@ -1,7 +1,7 @@
 (footprint "PinHeader_1x2_P2mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
 	(property "Reference" "REF**"
@@ -26,18 +26,6 @@
 			)
 		)
 	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "e68ec754-1887-4c66-8233-7b32952a563a")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
@@ -47,6 +35,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -59,6 +48,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -247,25 +237,26 @@
 	(pad "" smd trapezoid
 		(at -3.4 -2.25)
 		(size 1.6 3)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "26c44862-b0be-49ea-ad69-20c0d5df8ab9")
 	)
 	(pad "" smd trapezoid
 		(at 3.6 -2.25)
 		(size 1.6 3)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "5d156397-2f92-44ff-8670-cd015ec38fb6")
 	)
 	(pad "1" smd trapezoid
 		(at -1 0)
 		(size 1 5.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "bc717d8b-1d59-4e5b-a6c1-698221d81590")
 	)
 	(pad "2" smd trapezoid
 		(at 1 0)
 		(size 1 5.5)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "da32edb7-7684-431e-b238-889ea7ae55fd")
 	)
+	(embedded_fonts no)
 )
