@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "PKMCS0909E4000-R1"
 		(pin_names
 			(offset 0.0254)
@@ -147,6 +147,17 @@
 			)
 		)
 		(symbol "PKMCS0909E4000-R1_0_1"
+			(rectangle
+				(start 0 3.81)
+				(end 2.54 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
 					(xy 2.54 2.54) (xy 5.08 3.81) (xy 5.08 -1.27) (xy 2.54 0) (xy 2.54 2.54)
@@ -159,21 +170,10 @@
 					(type background)
 				)
 			)
-			(rectangle
-				(start 0 3.81)
-				(end 2.54 -1.27)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 			(arc
-				(start 6.35 -1.27)
+				(start 6.35 3.81)
 				(mid 7.9198 1.27)
-				(end 6.35 3.81)
+				(end 6.35 -1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -183,9 +183,9 @@
 				)
 			)
 			(arc
-				(start 6.35 0)
+				(start 6.35 2.54)
 				(mid 6.8761 1.27)
-				(end 6.35 2.54)
+				(end 6.35 0)
 				(stroke
 					(width 0)
 					(type default)
@@ -233,6 +233,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PS1240P02BT"
 		(pin_names
@@ -379,6 +380,17 @@
 			)
 		)
 		(symbol "PS1240P02BT_0_1"
+			(rectangle
+				(start 0 3.81)
+				(end 2.54 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
 					(xy 2.54 2.54) (xy 5.08 3.81) (xy 5.08 -1.27) (xy 2.54 0) (xy 2.54 2.54)
@@ -391,21 +403,10 @@
 					(type background)
 				)
 			)
-			(rectangle
-				(start 0 3.81)
-				(end 2.54 -1.27)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 			(arc
-				(start 6.35 -1.27)
+				(start 6.35 3.81)
 				(mid 7.9198 1.27)
-				(end 6.35 3.81)
+				(end 6.35 -1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -415,9 +416,9 @@
 				)
 			)
 			(arc
-				(start 6.35 0)
+				(start 6.35 2.54)
 				(mid 6.8761 1.27)
-				(end 6.35 2.54)
+				(end 6.35 0)
 				(stroke
 					(width 0)
 					(type default)
@@ -465,5 +466,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

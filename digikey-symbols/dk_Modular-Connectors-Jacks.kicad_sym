@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "54602-908LF"
 		(pin_names
 			(offset 1.016)
@@ -157,9 +157,35 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -9.525 6.35) (xy 12.065 6.35) (xy 12.065 -5.08) (xy 7.62 -5.08) (xy 7.62 -8.255) (xy 5.08 -8.255)
+					(xy 5.08 -10.16) (xy -2.54 -10.16) (xy -2.54 -8.255) (xy -5.08 -8.255) (xy -5.08 -5.08) (xy -9.525 -5.08)
+					(xy -9.525 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -7.874 6.35)
 				(end -7.366 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -7.62 7.62) (xy -7.62 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -179,9 +205,33 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy -5.08 7.62) (xy -5.08 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -2.794 6.35)
 				(end -2.286 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 7.62) (xy -2.54 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -203,105 +253,7 @@
 			)
 			(polyline
 				(pts
-					(xy -7.62 7.62) (xy -7.62 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -5.08 7.62) (xy -5.08 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 7.62) (xy -2.54 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 0 7.62) (xy 0 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 7.62) (xy 2.54 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 7.62) (xy 5.08 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 7.62 7.62) (xy 7.62 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 7.62) (xy 10.16 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -9.525 6.35) (xy 12.065 6.35) (xy 12.065 -5.08) (xy 7.62 -5.08) (xy 7.62 -8.255) (xy 5.08 -8.255)
-					(xy 5.08 -10.16) (xy -2.54 -10.16) (xy -2.54 -8.255) (xy -5.08 -8.255) (xy -5.08 -5.08) (xy -9.525 -5.08)
-					(xy -9.525 6.35)
 				)
 				(stroke
 					(width 0)
@@ -322,9 +274,33 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy 2.54 7.62) (xy 2.54 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start 4.826 6.35)
 				(end 5.334 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 7.62) (xy 5.08 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -344,9 +320,33 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy 7.62 7.62) (xy 7.62 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start 9.906 6.35)
 				(end 10.414 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.16 7.62) (xy 10.16 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -502,6 +502,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "87180-062LF"
 		(pin_names
@@ -658,9 +659,35 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -9.525 6.35) (xy 6.985 6.35) (xy 6.985 -5.08) (xy 4.064 -5.08) (xy 4.064 -7.366) (xy 2.032 -7.366)
+					(xy 2.032 -9.144) (xy -4.572 -9.144) (xy -4.572 -7.366) (xy -6.604 -7.366) (xy -6.604 -5.08) (xy -9.525 -5.08)
+					(xy -9.525 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -7.874 6.35)
 				(end -7.366 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -7.62 7.62) (xy -7.62 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -680,9 +707,33 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy -5.08 7.62) (xy -5.08 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -2.794 6.35)
 				(end -2.286 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 7.62) (xy -2.54 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -704,81 +755,7 @@
 			)
 			(polyline
 				(pts
-					(xy -7.62 7.62) (xy -7.62 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -5.08 7.62) (xy -5.08 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 7.62) (xy -2.54 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 0 7.62) (xy 0 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 7.62) (xy 2.54 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 7.62) (xy 5.08 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -9.525 6.35) (xy 6.985 6.35) (xy 6.985 -5.08) (xy 4.064 -5.08) (xy 4.064 -7.366) (xy 2.032 -7.366)
-					(xy 2.032 -9.144) (xy -4.572 -9.144) (xy -4.572 -7.366) (xy -6.604 -7.366) (xy -6.604 -5.08) (xy -9.525 -5.08)
-					(xy -9.525 6.35)
 				)
 				(stroke
 					(width 0)
@@ -799,9 +776,33 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy 2.54 7.62) (xy 2.54 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start 4.826 6.35)
 				(end 5.334 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 7.62) (xy 5.08 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -849,6 +850,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "RJLSE4208101T"
 		(pin_names
@@ -1005,9 +1007,35 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -9.271 6.35) (xy 11.811 6.35) (xy 11.811 -5.842) (xy 7.62 -5.842) (xy 7.62 -8.382) (xy 5.08 -8.382)
+					(xy 5.08 -10.16) (xy -2.54 -10.16) (xy -2.54 -8.382) (xy -5.08 -8.382) (xy -5.08 -5.842) (xy -9.271 -5.842)
+					(xy -9.271 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -7.874 6.35)
 				(end -7.366 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -7.62 7.62) (xy -7.62 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1027,9 +1055,33 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy -5.08 7.62) (xy -5.08 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -2.794 6.35)
 				(end -2.286 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 7.62) (xy -2.54 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1051,105 +1103,7 @@
 			)
 			(polyline
 				(pts
-					(xy -7.62 7.62) (xy -7.62 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -5.08 7.62) (xy -5.08 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 7.62) (xy -2.54 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 0 7.62) (xy 0 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 7.62) (xy 2.54 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 7.62) (xy 5.08 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 7.62 7.62) (xy 7.62 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 7.62) (xy 10.16 6.35)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -9.271 6.35) (xy 11.811 6.35) (xy 11.811 -5.842) (xy 7.62 -5.842) (xy 7.62 -8.382) (xy 5.08 -8.382)
-					(xy 5.08 -10.16) (xy -2.54 -10.16) (xy -2.54 -8.382) (xy -5.08 -8.382) (xy -5.08 -5.842) (xy -9.271 -5.842)
-					(xy -9.271 6.35)
 				)
 				(stroke
 					(width 0)
@@ -1170,9 +1124,33 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy 2.54 7.62) (xy 2.54 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start 4.826 6.35)
 				(end 5.334 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 7.62) (xy 5.08 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1192,9 +1170,33 @@
 					(type none)
 				)
 			)
+			(polyline
+				(pts
+					(xy 7.62 7.62) (xy 7.62 6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start 9.906 6.35)
 				(end 10.414 4.318)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.16 7.62) (xy 10.16 6.35)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1368,5 +1370,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

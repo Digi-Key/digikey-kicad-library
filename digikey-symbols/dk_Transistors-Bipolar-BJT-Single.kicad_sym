@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "2N2219A"
 		(pin_names
 			(offset 0)
@@ -172,7 +172,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -194,9 +194,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -218,37 +229,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N2219A_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -285,7 +267,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N2222"
 		(pin_names
@@ -456,7 +457,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -478,9 +479,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -502,37 +514,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N2222_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -544,6 +527,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -570,6 +571,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N2222A"
 		(pin_names
@@ -741,7 +743,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -763,9 +765,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -787,37 +800,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N2222A_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -854,7 +838,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N2905A"
 		(pin_names
@@ -1025,7 +1028,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1047,9 +1050,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1071,37 +1085,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N2905A_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -1113,6 +1098,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1139,6 +1142,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N2907A"
 		(pin_names
@@ -1309,7 +1313,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1331,9 +1335,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1355,37 +1370,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N2907A_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -1397,6 +1383,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1423,6 +1427,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3055G"
 		(pin_names
@@ -1594,7 +1599,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1616,9 +1621,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1640,17 +1656,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3055G_1_1"
 			(pin input line
@@ -1664,24 +1669,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1707,7 +1694,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3904"
 		(pin_names
@@ -1879,7 +1885,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1901,9 +1907,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1925,30 +1942,19 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3904_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
+			(pin input line
+				(at -5.08 0 0)
 				(length 2.54)
-				(name "E"
+				(name "B"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1974,17 +1980,17 @@
 					)
 				)
 			)
-			(pin input line
-				(at -5.08 0 0)
+			(pin passive line
+				(at 2.54 -5.08 90)
 				(length 2.54)
-				(name "B"
+				(name "E"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1993,6 +1999,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3904-AP"
 		(pin_names
@@ -2164,7 +2171,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -2186,9 +2193,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -2210,37 +2228,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3904-AP_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -2277,7 +2266,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3904BU"
 		(pin_names
@@ -2449,7 +2457,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -2471,9 +2479,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -2495,37 +2514,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3904BU_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -2562,7 +2552,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3904TA"
 		(pin_names
@@ -2734,7 +2743,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -2756,9 +2765,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -2780,37 +2800,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3904TA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -2847,7 +2838,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3904TF"
 		(pin_names
@@ -3019,7 +3029,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -3041,9 +3051,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -3065,37 +3086,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3904TF_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -3132,7 +3124,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3904TFR"
 		(pin_names
@@ -3304,7 +3315,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -3326,9 +3337,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -3350,37 +3372,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3904TFR_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -3417,7 +3410,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3906"
 		(pin_names
@@ -3588,7 +3600,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -3610,9 +3622,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -3634,37 +3657,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3906_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -3676,6 +3670,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3702,6 +3714,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3906-AP"
 		(pin_names
@@ -3872,7 +3885,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -3894,9 +3907,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -3918,37 +3942,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3906-AP_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -3960,6 +3955,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3986,6 +3999,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3906BU"
 		(pin_names
@@ -4156,7 +4170,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -4178,9 +4192,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -4202,37 +4227,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3906BU_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -4244,6 +4240,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4270,6 +4284,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3906TA"
 		(pin_names
@@ -4440,7 +4455,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -4462,9 +4477,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -4486,37 +4512,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3906TA_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -4528,6 +4525,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4554,6 +4569,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N3906TFR"
 		(pin_names
@@ -4724,7 +4740,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -4746,9 +4762,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -4770,37 +4797,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N3906TFR_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -4812,6 +4810,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4838,6 +4854,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N4401-AP"
 		(pin_names
@@ -5008,7 +5025,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -5030,9 +5047,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.5814)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -5054,37 +5082,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.5814)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N4401-AP_1_1"
-			(pin input line
-				(at 2.54 -7.62 90)
-				(length 5.08)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -8.89 0 0)
 				(length 5.08)
@@ -5121,7 +5120,26 @@
 					)
 				)
 			)
+			(pin input line
+				(at 2.54 -7.62 90)
+				(length 5.08)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N4401BU"
 		(pin_names
@@ -5293,7 +5311,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -5315,9 +5333,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -5339,37 +5368,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N4401BU_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -5406,7 +5406,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N4401TFR"
 		(pin_names
@@ -5578,7 +5597,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -5600,9 +5619,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -5624,37 +5654,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N4401TFR_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -5691,7 +5692,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N4403-AP"
 		(pin_names
@@ -5862,7 +5882,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -5884,9 +5904,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -5908,37 +5939,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N4403-AP_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -5950,6 +5952,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -5976,6 +5996,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N4403BU"
 		(pin_names
@@ -6146,7 +6167,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -6168,9 +6189,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -6192,37 +6224,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N4403BU_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -6234,6 +6237,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -6260,6 +6281,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N4403TFR"
 		(pin_names
@@ -6430,7 +6452,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -6452,9 +6474,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -6476,37 +6509,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N4403TFR_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -6518,6 +6522,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -6544,6 +6566,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N5087"
 		(pin_names
@@ -6714,7 +6737,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -6736,9 +6759,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -6760,37 +6794,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N5087_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -6802,6 +6807,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -6828,6 +6851,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N5088BU_Obsolete"
 		(pin_names
@@ -6999,7 +7023,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -7021,9 +7045,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -7045,37 +7080,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N5088BU_Obsolete_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -7112,7 +7118,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N5401_NonStock"
 		(pin_names
@@ -7283,7 +7308,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -7305,9 +7330,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -7329,37 +7365,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N5401_NonStock_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -7371,6 +7378,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7397,6 +7422,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N5551TA"
 		(pin_names
@@ -7568,7 +7594,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -7590,9 +7616,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -7614,37 +7651,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2N5551TA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -7681,7 +7689,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2SA1492"
 		(pin_names
@@ -7852,7 +7879,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -7874,9 +7901,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -7898,17 +7936,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2SA1492_1_1"
 			(pin input line
@@ -7922,24 +7949,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7965,7 +7974,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2SA1837_F_M__Obsolete"
 		(pin_names
@@ -8136,7 +8164,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -8158,9 +8186,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -8182,17 +8221,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2SA1837_F_M__Obsolete_1_1"
 			(pin input line
@@ -8206,24 +8234,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8249,7 +8259,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2SA1943-O_Q_"
 		(pin_names
@@ -8420,7 +8449,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -8442,9 +8471,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -8466,17 +8506,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2SA1943-O_Q__1_1"
 			(pin input line
@@ -8490,24 +8519,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8533,7 +8544,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2SB1560"
 		(pin_names
@@ -8704,7 +8734,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -8726,9 +8756,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -8750,17 +8791,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "2SB1560_1_1"
 			(pin input line
@@ -8774,24 +8804,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8817,7 +8829,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2SC3856"
 		(pin_names
@@ -8989,7 +9020,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -9011,9 +9042,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -9033,17 +9075,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -9103,6 +9134,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2SC5200-O_Q__NonStock"
 		(pin_names
@@ -9274,7 +9306,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -9296,9 +9328,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -9318,17 +9361,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -9388,6 +9420,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2SD2390"
 		(pin_names
@@ -9559,7 +9592,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -9581,9 +9614,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -9603,17 +9647,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -9673,6 +9706,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC32725TA"
 		(pin_names
@@ -9843,7 +9877,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -9865,9 +9899,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -9889,37 +9934,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC32725TA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -9956,7 +9972,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC33725TA"
 		(pin_names
@@ -10128,7 +10163,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -10150,9 +10185,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -10174,37 +10220,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC33725TA_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -10216,6 +10233,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10242,6 +10277,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC33740TA"
 		(pin_names
@@ -10413,7 +10449,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -10435,9 +10471,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -10459,37 +10506,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC33740TA_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -10501,6 +10519,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10527,6 +10563,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC546BTA"
 		(pin_names
@@ -10698,7 +10735,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -10720,9 +10757,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -10744,37 +10792,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC546BTA_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -10786,6 +10805,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10812,6 +10849,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC547BTA"
 		(pin_names
@@ -10983,7 +11021,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11005,9 +11043,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11029,37 +11078,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC547BTA_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -11071,6 +11091,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -11097,6 +11135,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC548BTA"
 		(pin_names
@@ -11268,7 +11307,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11290,9 +11329,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11314,37 +11364,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC548BTA_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -11356,6 +11377,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -11382,6 +11421,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC548CTA"
 		(pin_names
@@ -11553,7 +11593,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11575,9 +11615,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11599,37 +11650,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC548CTA_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -11641,6 +11663,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -11667,6 +11707,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC549CTA"
 		(pin_names
@@ -11838,7 +11879,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11860,9 +11901,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -11884,37 +11936,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC549CTA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -11951,7 +11974,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC556BTA"
 		(pin_names
@@ -12122,7 +12164,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -12144,9 +12186,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -12168,37 +12221,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC556BTA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -12235,7 +12259,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC557BTA"
 		(pin_names
@@ -12406,7 +12449,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -12428,9 +12471,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -12452,37 +12506,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC557BTA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -12519,7 +12544,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC560CTA"
 		(pin_names
@@ -12690,7 +12734,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -12712,9 +12756,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -12736,37 +12791,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC560CTA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -12803,7 +12829,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC807-40_215"
 		(pin_names
@@ -12974,7 +13019,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -12996,9 +13041,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -13020,17 +13076,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC807-40_215_1_1"
 			(pin input line
@@ -13044,24 +13089,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13087,7 +13114,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC817-25-TP"
 		(pin_names
@@ -13259,7 +13305,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -13281,9 +13327,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -13305,17 +13362,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC817-25-TP_1_1"
 			(pin input line
@@ -13329,24 +13375,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13372,7 +13400,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC817-25LT1G"
 		(pin_names
@@ -13544,7 +13591,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -13566,9 +13613,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -13590,17 +13648,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC817-25LT1G_1_1"
 			(pin input line
@@ -13614,24 +13661,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13657,7 +13686,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC817-40_215"
 		(pin_names
@@ -13829,7 +13877,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -13851,9 +13899,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -13875,17 +13934,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC817-40_215_1_1"
 			(pin input line
@@ -13899,24 +13947,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13942,7 +13972,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC846B_215"
 		(pin_names
@@ -14114,7 +14163,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -14136,9 +14185,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -14160,17 +14220,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC846B_215_1_1"
 			(pin input line
@@ -14184,24 +14233,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -14227,7 +14258,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC847BLT1G"
 		(pin_names
@@ -14399,7 +14449,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -14421,9 +14471,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -14445,17 +14506,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC847BLT1G_1_1"
 			(pin input line
@@ -14469,24 +14519,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -14512,7 +14544,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC847B_215"
 		(pin_names
@@ -14684,7 +14735,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -14706,9 +14757,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -14730,17 +14792,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC847B_215_1_1"
 			(pin input line
@@ -14754,24 +14805,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -14797,7 +14830,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BC847C_215"
 		(pin_names
@@ -14968,7 +15020,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -14990,9 +15042,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.5814)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -15014,37 +15077,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.5814)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "BC847C_215_1_1"
-			(pin input line
-				(at 2.54 -7.62 90)
-				(length 5.08)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -8.89 0 0)
 				(length 5.08)
@@ -15081,7 +15115,26 @@
 					)
 				)
 			)
+			(pin input line
+				(at 2.54 -7.62 90)
+				(length 5.08)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "D45H11"
 		(pin_names
@@ -15252,7 +15305,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -15274,9 +15327,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -15298,17 +15362,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "D45H11_1_1"
 			(pin input line
@@ -15322,24 +15375,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -15365,7 +15400,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "FMMT458TA"
 		(pin_names
@@ -15537,7 +15591,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -15559,9 +15613,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -15583,17 +15648,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "FMMT458TA_1_1"
 			(pin input line
@@ -15607,24 +15661,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -15650,7 +15686,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "FMMT493TA"
 		(pin_names
@@ -15822,7 +15877,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -15844,9 +15899,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -15868,17 +15934,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "FMMT493TA_1_1"
 			(pin input line
@@ -15892,24 +15947,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -15935,7 +15972,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "KSA1220AYS"
 		(pin_names
@@ -16106,7 +16162,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -16128,9 +16184,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -16152,19 +16219,26 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "KSA1220AYS_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
@@ -16201,25 +16275,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at -5.08 0 0)
-				(length 2.54)
-				(name "B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "KSC1815YTA"
 		(pin_names
@@ -16391,7 +16448,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -16413,9 +16470,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -16437,30 +16505,19 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "KSC1815YTA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
+			(pin input line
+				(at -5.08 0 0)
 				(length 2.54)
-				(name "E"
+				(name "B"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16486,17 +16543,17 @@
 					)
 				)
 			)
-			(pin input line
-				(at -5.08 0 0)
+			(pin passive line
+				(at 2.54 -5.08 90)
 				(length 2.54)
-				(name "B"
+				(name "E"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16505,6 +16562,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "KSC1845FTA"
 		(pin_names
@@ -16676,7 +16734,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -16698,9 +16756,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -16722,30 +16791,19 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "KSC1845FTA_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
+			(pin input line
+				(at -5.08 0 0)
 				(length 2.54)
-				(name "E"
+				(name "B"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16771,17 +16829,17 @@
 					)
 				)
 			)
-			(pin input line
-				(at -5.08 0 0)
+			(pin passive line
+				(at 2.54 -5.08 90)
 				(length 2.54)
-				(name "B"
+				(name "E"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -16790,6 +16848,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "KSP2222ABU"
 		(pin_names
@@ -16961,7 +17020,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -16983,9 +17042,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -17007,37 +17077,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "KSP2222ABU_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -17074,7 +17115,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJ15003G"
 		(pin_names
@@ -17246,7 +17306,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -17268,9 +17328,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -17290,17 +17361,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -17360,6 +17420,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJ15024G"
 		(pin_names
@@ -17531,7 +17592,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -17553,9 +17614,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -17577,17 +17649,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MJ15024G_1_1"
 			(pin input line
@@ -17601,24 +17662,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17644,7 +17687,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJ21193G"
 		(pin_names
@@ -17815,7 +17877,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -17837,9 +17899,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -17859,17 +17932,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -17929,6 +17991,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJE15030G"
 		(pin_names
@@ -18100,7 +18163,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -18122,9 +18185,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -18144,17 +18218,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -18214,6 +18277,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJE15031G"
 		(pin_names
@@ -18384,7 +18448,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -18406,9 +18470,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -18430,17 +18505,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MJE15031G_1_1"
 			(pin input line
@@ -18454,24 +18518,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -18497,7 +18543,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJE15032G"
 		(pin_names
@@ -18669,7 +18734,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -18691,9 +18756,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -18713,17 +18789,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -18783,6 +18848,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJE15033G"
 		(pin_names
@@ -18953,7 +19019,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -18975,9 +19041,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -18999,17 +19076,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MJE15033G_1_1"
 			(pin input line
@@ -19023,24 +19089,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -19066,7 +19114,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJE2955TTU"
 		(pin_names
@@ -19237,7 +19304,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -19259,9 +19326,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -19283,17 +19361,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MJE2955TTU_1_1"
 			(pin input line
@@ -19307,24 +19374,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -19350,7 +19399,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJE3055T"
 		(pin_names
@@ -19522,7 +19590,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -19544,9 +19612,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -19566,17 +19645,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -19636,6 +19704,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2222A-7-F"
 		(pin_names
@@ -19807,7 +19876,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -19829,9 +19898,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -19853,17 +19933,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2222A-7-F_1_1"
 			(pin input line
@@ -19877,24 +19946,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -19920,7 +19971,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2222A-TP"
 		(pin_names
@@ -20092,7 +20162,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -20114,9 +20184,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -20138,17 +20219,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2222A-TP_1_1"
 			(pin input line
@@ -20162,24 +20232,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -20205,7 +20257,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2222ALT1G"
 		(pin_names
@@ -20377,7 +20448,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -20399,9 +20470,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -20423,17 +20505,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2222ALT1G_1_1"
 			(pin input line
@@ -20447,24 +20518,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -20490,7 +20543,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2222ALT3G"
 		(pin_names
@@ -20662,7 +20734,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -20684,9 +20756,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -20708,17 +20791,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2222ALT3G_1_1"
 			(pin input line
@@ -20732,24 +20804,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -20775,7 +20829,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2222A_Obsolete"
 		(pin_names
@@ -20947,7 +21020,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -20969,9 +21042,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -20993,17 +21077,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2222A_Obsolete_1_1"
 			(pin input line
@@ -21017,24 +21090,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -21060,7 +21115,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2222LT1G"
 		(pin_names
@@ -21232,7 +21306,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -21254,9 +21328,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -21278,17 +21363,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2222LT1G_1_1"
 			(pin input line
@@ -21302,24 +21376,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -21345,7 +21401,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2907A-7-F"
 		(pin_names
@@ -21516,7 +21591,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -21538,9 +21613,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -21562,17 +21648,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2907A-7-F_1_1"
 			(pin input line
@@ -21586,24 +21661,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -21629,7 +21686,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2907A-TP"
 		(pin_names
@@ -21800,7 +21876,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -21822,9 +21898,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -21846,17 +21933,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2907A-TP_1_1"
 			(pin input line
@@ -21870,24 +21946,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -21913,7 +21971,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2907ALT1G"
 		(pin_names
@@ -22084,7 +22161,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -22106,9 +22183,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -22130,17 +22218,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2907ALT1G_1_1"
 			(pin input line
@@ -22154,24 +22231,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -22197,7 +22256,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT2907A_Obsolete"
 		(pin_names
@@ -22368,7 +22446,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -22390,9 +22468,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -22414,17 +22503,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT2907A_Obsolete_1_1"
 			(pin input line
@@ -22438,24 +22516,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -22481,7 +22541,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3904-7-F"
 		(pin_names
@@ -22653,7 +22732,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -22675,9 +22754,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -22699,17 +22789,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3904-7-F_1_1"
 			(pin input line
@@ -22723,24 +22802,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -22766,7 +22827,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3904-TP"
 		(pin_names
@@ -22938,7 +23018,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -22960,9 +23040,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -22984,17 +23075,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3904-TP_1_1"
 			(pin input line
@@ -23008,24 +23088,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -23051,7 +23113,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3904LT1G"
 		(pin_names
@@ -23223,7 +23304,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -23245,9 +23326,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -23269,17 +23361,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3904LT1G_1_1"
 			(pin input line
@@ -23293,24 +23374,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -23336,7 +23399,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3904LT3G"
 		(pin_names
@@ -23508,7 +23590,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -23530,9 +23612,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -23554,17 +23647,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3904LT3G_1_1"
 			(pin input line
@@ -23578,24 +23660,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -23621,7 +23685,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3904WT1G"
 		(pin_names
@@ -23793,7 +23876,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -23815,9 +23898,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -23839,17 +23933,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3904WT1G_1_1"
 			(pin input line
@@ -23863,24 +23946,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -23906,7 +23971,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3904_215"
 		(pin_names
@@ -24078,7 +24162,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -24100,9 +24184,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -24124,17 +24219,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3904_215_1_1"
 			(pin input line
@@ -24148,24 +24232,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24191,7 +24257,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3904_Obsolete"
 		(pin_names
@@ -24363,7 +24448,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -24385,9 +24470,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -24409,17 +24505,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3904_Obsolete_1_1"
 			(pin input line
@@ -24433,24 +24518,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24476,7 +24543,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3906-7-F"
 		(pin_names
@@ -24647,7 +24733,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -24669,9 +24755,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -24693,17 +24790,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3906-7-F_1_1"
 			(pin input line
@@ -24717,24 +24803,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -24760,7 +24828,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3906-TP"
 		(pin_names
@@ -24931,7 +25018,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -24953,9 +25040,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -24977,17 +25075,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3906-TP_1_1"
 			(pin input line
@@ -25001,24 +25088,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25044,7 +25113,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3906LT1G"
 		(pin_names
@@ -25215,7 +25303,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 2.54)
+					(xy 0 1.27) (xy 2.54 2.54)
 				)
 				(stroke
 					(width 0)
@@ -25223,6 +25311,17 @@
 				)
 				(fill
 					(type none)
+				)
+			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
 				)
 			)
 			(polyline
@@ -25239,7 +25338,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 1.27) (xy 2.54 2.54)
+					(xy 0 -2.54) (xy 0 2.54)
 				)
 				(stroke
 					(width 0)
@@ -25261,17 +25360,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3906LT1G_1_1"
 			(pin input line
@@ -25285,24 +25373,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25328,7 +25398,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT3906_Obsolete"
 		(pin_names
@@ -25499,7 +25588,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -25521,9 +25610,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -25545,17 +25645,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT3906_Obsolete_1_1"
 			(pin input line
@@ -25569,24 +25658,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25612,7 +25683,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT4401-7-F"
 		(pin_names
@@ -25784,7 +25874,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -25806,9 +25896,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -25830,17 +25931,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT4401-7-F_1_1"
 			(pin input line
@@ -25854,24 +25944,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -25897,7 +25969,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT4401LT1G"
 		(pin_names
@@ -26069,7 +26160,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -26091,9 +26182,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -26115,17 +26217,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT4401LT1G_1_1"
 			(pin input line
@@ -26139,24 +26230,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -26182,7 +26255,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT4401_Obsolete"
 		(pin_names
@@ -26354,7 +26446,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -26376,9 +26468,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -26400,17 +26503,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT4401_Obsolete_1_1"
 			(pin input line
@@ -26424,24 +26516,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -26467,7 +26541,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT4403LT1G"
 		(pin_names
@@ -26638,7 +26731,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -26660,9 +26753,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -26682,17 +26786,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -26752,6 +26845,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT4403_Obsolete"
 		(pin_names
@@ -26922,7 +27016,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -26944,9 +27038,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -26968,17 +27073,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT4403_Obsolete_1_1"
 			(pin input line
@@ -26992,24 +27086,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27035,7 +27111,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBT5551LT1G"
 		(pin_names
@@ -27207,7 +27302,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -27229,9 +27324,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -27253,17 +27359,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBT5551LT1G_1_1"
 			(pin input line
@@ -27277,24 +27372,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27320,7 +27397,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBTA06LT1G"
 		(pin_names
@@ -27492,7 +27588,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -27514,9 +27610,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -27538,17 +27645,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBTA06LT1G_1_1"
 			(pin input line
@@ -27562,24 +27658,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27605,7 +27683,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBTA06_Obsolete"
 		(pin_names
@@ -27777,7 +27874,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -27799,9 +27896,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -27823,17 +27931,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBTA06_Obsolete_1_1"
 			(pin input line
@@ -27847,24 +27944,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -27890,7 +27969,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMBTA42LT1G"
 		(pin_names
@@ -28062,7 +28160,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -28084,9 +28182,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -28108,17 +28217,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMBTA42LT1G_1_1"
 			(pin input line
@@ -28132,24 +28230,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -28175,7 +28255,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MMSS8050-H-TP"
 		(pin_names
@@ -28347,7 +28446,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -28369,9 +28468,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -28393,17 +28503,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MMSS8050-H-TP_1_1"
 			(pin input line
@@ -28417,24 +28516,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -28460,7 +28541,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MPSA06"
 		(pin_names
@@ -28632,7 +28732,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -28654,9 +28754,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -28678,37 +28789,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MPSA06_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -28745,7 +28827,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MPSA06-AP"
 		(pin_names
@@ -28917,7 +29018,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -28939,9 +29040,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -28963,37 +29075,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MPSA06-AP_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -29030,7 +29113,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MPSA42"
 		(pin_names
@@ -29202,7 +29304,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -29224,9 +29326,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -29248,37 +29361,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MPSA42_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -29315,7 +29399,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MPSA42-AP"
 		(pin_names
@@ -29487,7 +29590,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -29509,9 +29612,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -29533,37 +29647,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MPSA42-AP_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -29600,7 +29685,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MPSA56-AP"
 		(pin_names
@@ -29771,7 +29875,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -29793,9 +29897,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -29817,37 +29932,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MPSA56-AP_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -29859,6 +29945,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -29885,6 +29989,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MPSA92-AP"
 		(pin_names
@@ -30055,7 +30160,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -30077,9 +30182,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -30101,37 +30217,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "MPSA92-AP_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -30143,6 +30230,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -30169,6 +30274,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PMBT2222A_215"
 		(pin_names
@@ -30340,7 +30446,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -30362,9 +30468,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -30386,17 +30503,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "PMBT2222A_215_1_1"
 			(pin input line
@@ -30410,24 +30516,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -30453,7 +30541,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PMBT3906_215"
 		(pin_names
@@ -30624,7 +30731,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -30646,9 +30753,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -30670,17 +30788,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "PMBT3906_215_1_1"
 			(pin input line
@@ -30694,24 +30801,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -30737,7 +30826,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PN2222A"
 		(pin_names
@@ -30909,7 +31017,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -30931,9 +31039,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -30955,37 +31074,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "PN2222A_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -31022,7 +31112,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PN2222ABU"
 		(pin_names
@@ -31194,7 +31303,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -31216,9 +31325,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -31240,37 +31360,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "PN2222ABU_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -31307,7 +31398,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PN2222ATF"
 		(pin_names
@@ -31479,7 +31589,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -31501,9 +31611,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -31525,37 +31646,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "PN2222ATF_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -31592,7 +31684,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PN2222ATFR"
 		(pin_names
@@ -31764,7 +31875,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -31786,9 +31897,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -31810,37 +31932,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "PN2222ATFR_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -31877,7 +31970,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PN2907A-AP"
 		(pin_names
@@ -32048,7 +32160,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -32070,9 +32182,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -32094,37 +32217,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "PN2907A-AP_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -32136,6 +32230,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -32162,6 +32274,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PN2907ABU"
 		(pin_names
@@ -32332,7 +32445,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -32354,9 +32467,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -32378,37 +32502,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "PN2907ABU_1_1"
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -32420,6 +32515,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -32446,6 +32559,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PZT2222A_Obsolete"
 		(pin_names
@@ -32617,7 +32731,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -32639,9 +32753,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -32661,17 +32786,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -32731,6 +32845,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP102"
 		(pin_names
@@ -32902,7 +33017,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -32924,9 +33039,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -32946,17 +33072,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -33016,6 +33131,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP120"
 		(pin_names
@@ -33187,7 +33303,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -33209,9 +33325,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -33231,17 +33358,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -33301,6 +33417,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP120488_Obsolete"
 		(pin_names
@@ -33472,7 +33589,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -33494,9 +33611,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -33516,17 +33644,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -33586,6 +33703,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP120G"
 		(pin_names
@@ -33757,7 +33875,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -33779,9 +33897,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -33801,17 +33930,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -33871,6 +33989,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP122G"
 		(pin_names
@@ -34041,7 +34160,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -34063,9 +34182,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -34087,17 +34217,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "TIP122G_1_1"
 			(pin input line
@@ -34111,24 +34230,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -34154,7 +34255,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP142"
 		(pin_names
@@ -34325,7 +34445,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -34347,9 +34467,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.5814)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -34371,37 +34502,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.5814)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "TIP142_1_1"
-			(pin input line
-				(at 2.54 -7.62 90)
-				(length 5.08)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -8.89 0 0)
 				(length 5.08)
@@ -34438,7 +34540,26 @@
 					)
 				)
 			)
+			(pin input line
+				(at 2.54 -7.62 90)
+				(length 5.08)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP30C_Obsolete"
 		(pin_names
@@ -34609,7 +34730,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -34631,9 +34752,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -34655,17 +34787,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "TIP30C_Obsolete_1_1"
 			(pin input line
@@ -34679,24 +34800,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -34722,7 +34825,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP36C"
 		(pin_names
@@ -34893,7 +35015,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -34915,9 +35037,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -34939,17 +35072,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "TIP36C_1_1"
 			(pin input line
@@ -34963,24 +35085,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35006,7 +35110,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP41C_Obsolete"
 		(pin_names
@@ -35178,7 +35301,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -35200,9 +35323,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -35222,17 +35356,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -35292,6 +35415,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TIP42C_Obsolete"
 		(pin_names
@@ -35462,7 +35586,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -35484,9 +35608,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 2.9972)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -35508,17 +35643,6 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 2.9972)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "TIP42C_Obsolete_1_1"
 			(pin input line
@@ -35532,24 +35656,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "C"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -35575,7 +35681,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "ZTX450"
 		(pin_names
@@ -35747,7 +35872,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -1.27) (xy 2.54 -2.54)
+					(xy 0 2.54) (xy 0 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -35769,9 +35894,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 3.2512)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 2.54) (xy 0 -2.54)
+					(xy 0 -1.27) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -35793,37 +35929,8 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.2512)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "ZTX450_1_1"
-			(pin passive line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(name "E"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -5.08 0 0)
 				(length 2.54)
@@ -35860,6 +35967,25 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 )

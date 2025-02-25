@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "BC9VPC"
 		(pin_names
 			(offset 1.016)
@@ -171,7 +171,7 @@
 			)
 			(polyline
 				(pts
-					(xy -1.905 0) (xy -2.54 0)
+					(xy -1.905 2.54) (xy -1.905 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -183,7 +183,7 @@
 			)
 			(polyline
 				(pts
-					(xy -1.905 2.54) (xy -1.905 -2.54)
+					(xy -1.905 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -242,24 +242,6 @@
 				)
 			)
 			(pin power_in line
-				(at 7.62 0 180)
-				(length 5.08)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "NEG"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
 				(at -7.62 0 0)
 				(length 5.08)
 				(name "~"
@@ -277,10 +259,31 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 7.62 0 180)
+				(length 5.08)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "NEG"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BS-7"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
 			(offset 1.016)
 		)
@@ -427,18 +430,6 @@
 		(symbol "BS-7_1_1"
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 0 1.905) (xy 0 2.54)
 				)
 				(stroke
@@ -451,19 +442,7 @@
 			)
 			(polyline
 				(pts
-					(xy 1.27 -1.905) (xy -1.27 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 0.635) (xy -1.27 0.635)
+					(xy 0 -2.54) (xy 0 -1.905)
 				)
 				(stroke
 					(width 0)
@@ -487,7 +466,7 @@
 			)
 			(polyline
 				(pts
-					(xy 1.778 2.794) (xy 0.762 2.794)
+					(xy 1.27 0.635) (xy -1.27 0.635)
 				)
 				(stroke
 					(width 0)
@@ -499,7 +478,19 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -0.635) (xy -2.54 -0.635)
+					(xy 1.27 -1.905) (xy -1.27 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.778 2.794) (xy 0.762 2.794)
 				)
 				(stroke
 					(width 0)
@@ -521,22 +512,16 @@
 					(type none)
 				)
 			)
-			(pin power_out line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(polyline
+				(pts
+					(xy 2.54 -0.635) (xy -2.54 -0.635)
 				)
-				(number "Neg"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin power_out line
@@ -557,6 +542,25 @@
 					)
 				)
 			)
+			(pin power_out line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "Neg"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 )

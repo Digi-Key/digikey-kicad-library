@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "ADM3251EARWZ"
 		(pin_names
 			(offset 1.016)
@@ -151,17 +151,17 @@
 			)
 		)
 		(symbol "ADM3251EARWZ_1_1"
-			(pin no_connect line
-				(at -15.24 -10.16 0)
+			(pin bidirectional line
+				(at -15.24 10.16 0)
 				(length 3.81)
-				(name "NC"
+				(name "TIN"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -169,35 +169,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 2.54 -20.32 90)
+			(pin bidirectional line
+				(at -15.24 7.62 0)
 				(length 3.81)
-				(name "GND"
+				(name "RIN"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 5.08 -20.32 90)
-				(length 3.81)
-				(name "GND/ISO"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
+				(number "15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -216,6 +198,24 @@
 					)
 				)
 				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin unspecified line
+				(at -15.24 2.54 0)
+				(length 3.81)
+				(name "V+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -259,42 +259,6 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -15.24 7.62 0)
-				(length 3.81)
-				(name "RIN"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "15"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 12.7 5.08 180)
-				(length 3.81)
-				(name "TOUT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive line
 				(at -15.24 -5.08 0)
 				(length 3.81)
@@ -331,71 +295,17 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -15.24 2.54 0)
+			(pin no_connect line
+				(at -15.24 -10.16 0)
 				(length 3.81)
-				(name "V+"
+				(name "NC"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "19"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -2.54 17.78 270)
-				(length 3.81)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 2.54 17.78 270)
-				(length 3.81)
-				(name "VISO"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 17.78 270)
-				(length 3.81)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -440,6 +350,24 @@
 				)
 			)
 			(pin power_in line
+				(at -2.54 17.78 270)
+				(length 3.81)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
 				(at -2.54 -20.32 90)
 				(length 3.81)
 				(name "GND"
@@ -450,6 +378,24 @@
 					)
 				)
 				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 17.78 270)
+				(length 3.81)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -475,6 +421,60 @@
 					)
 				)
 			)
+			(pin power_in line
+				(at 2.54 17.78 270)
+				(length 3.81)
+				(name "VISO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -20.32 90)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 5.08 -20.32 90)
+				(length 3.81)
+				(name "GND/ISO"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin output line
 				(at 12.7 7.62 180)
 				(length 3.81)
@@ -493,17 +493,17 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -15.24 10.16 0)
+			(pin output line
+				(at 12.7 5.08 180)
 				(length 3.81)
-				(name "TIN"
+				(name "TOUT"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "9"
+				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -512,6 +512,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "ISO1540DR"
 		(pin_names
@@ -659,14 +660,14 @@
 		)
 		(symbol "ISO1540DR_0_1"
 			(rectangle
-				(start -7.62 -2.54)
-				(end -6.35 -2.54)
+				(start -7.62 7.62)
+				(end 7.62 -5.08)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
 			(rectangle
@@ -681,174 +682,8 @@
 				)
 			)
 			(rectangle
-				(start -7.62 7.62)
-				(end 7.62 -5.08)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(rectangle
-				(start -2.54 -2.54)
-				(end -1.27 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -2.54 -1.27)
-				(end -1.27 -1.27)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -2.54 3.81)
-				(end -1.27 3.81)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.27 2.54)
-				(end -2.54 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 -5.08)
-				(end -0.635 -4.445)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 -3.81)
-				(end -0.635 -3.175)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 -2.54)
-				(end -0.635 -1.905)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 -1.27)
-				(end -0.635 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 0)
-				(end -0.635 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 1.27)
-				(end -0.635 1.905)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 2.54)
-				(end -0.635 3.175)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 4.445)
-				(end -0.635 3.81)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 5.08)
-				(end -0.635 5.715)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.635 6.35)
-				(end -0.635 6.985)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -6.35 -1.27) (xy -5.08 -1.27)
-				)
+				(start -7.62 -2.54)
+				(end -6.35 -2.54)
 				(stroke
 					(width 0)
 					(type default)
@@ -860,198 +695,6 @@
 			(polyline
 				(pts
 					(xy -6.35 2.54) (xy -5.08 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.572 -0.889) (xy -5.08 -1.651)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.572 2.921) (xy -5.08 2.159)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.318 -1.016) (xy -4.699 -1.651)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.318 2.794) (xy -4.699 2.159)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 -2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 -1.27) (xy -2.54 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 2.54) (xy -2.54 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 3.81) (xy -2.54 3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 -2.54) (xy 2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 -1.27) (xy 2.54 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 2.54) (xy 2.54 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 3.81) (xy 2.54 3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 4.318 -2.794) (xy 4.699 -2.159)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 4.318 4.064) (xy 4.699 3.429)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 4.572 -2.921) (xy 5.08 -2.159)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 4.572 4.191) (xy 5.08 3.429)
 				)
 				(stroke
 					(width 0)
@@ -1075,79 +718,7 @@
 			)
 			(polyline
 				(pts
-					(xy 5.08 3.81) (xy 6.35 3.81) (xy 6.35 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -5.08 -0.635) (xy -5.08 -1.905) (xy -3.81 -1.27) (xy -5.08 -0.635)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -5.08 3.175) (xy -5.08 1.905) (xy -3.81 2.54) (xy -5.08 3.175)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -5.08 3.81) (xy -3.81 3.175) (xy -3.81 4.445) (xy -5.08 3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 3.81) (xy 5.08 3.175) (xy 5.08 4.445) (xy 3.81 3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 6.35 -1.27) (xy 5.08 -1.27) (xy 3.81 -1.905) (xy 3.81 -0.635) (xy 5.08 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 6.35 2.54) (xy 5.08 2.54) (xy 3.81 3.175) (xy 3.81 1.905) (xy 5.08 2.54)
+					(xy -6.35 -1.27) (xy -5.08 -1.27)
 				)
 				(stroke
 					(width 0)
@@ -1171,8 +742,127 @@
 			)
 			(polyline
 				(pts
-					(xy 6.35 -1.27) (xy 6.35 -2.54) (xy 5.08 -2.54) (xy 5.08 -1.905) (xy 3.81 -2.54) (xy 5.08 -3.175)
-					(xy 5.08 -2.54)
+					(xy -5.08 3.81) (xy -3.81 3.175) (xy -3.81 4.445) (xy -5.08 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 3.175) (xy -5.08 1.905) (xy -3.81 2.54) (xy -5.08 3.175)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -0.635) (xy -5.08 -1.905) (xy -3.81 -1.27) (xy -5.08 -0.635)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.572 2.921) (xy -5.08 2.159)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.572 -0.889) (xy -5.08 -1.651)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.318 2.794) (xy -4.699 2.159)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.318 -1.016) (xy -4.699 -1.651)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 3.81) (xy -2.54 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 2.54) (xy -2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -1.27) (xy -2.54 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -2.54) (xy -2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1183,8 +873,8 @@
 				)
 			)
 			(rectangle
-				(start 0.635 -4.445)
-				(end 0.635 -3.81)
+				(start -2.54 3.81)
+				(end -1.27 3.81)
 				(stroke
 					(width 0)
 					(type default)
@@ -1194,8 +884,8 @@
 				)
 			)
 			(rectangle
-				(start 0.635 -3.175)
-				(end 0.635 -2.54)
+				(start -2.54 -1.27)
+				(end -1.27 -1.27)
 				(stroke
 					(width 0)
 					(type default)
@@ -1205,8 +895,8 @@
 				)
 			)
 			(rectangle
-				(start 0.635 -1.905)
-				(end 0.635 -1.27)
+				(start -2.54 -2.54)
+				(end -1.27 -2.54)
 				(stroke
 					(width 0)
 					(type default)
@@ -1216,8 +906,8 @@
 				)
 			)
 			(rectangle
-				(start 0.635 -0.635)
-				(end 0.635 0)
+				(start -1.27 2.54)
+				(end -2.54 2.54)
 				(stroke
 					(width 0)
 					(type default)
@@ -1227,8 +917,8 @@
 				)
 			)
 			(rectangle
-				(start 0.635 0.635)
-				(end 0.635 1.27)
+				(start -0.635 6.35)
+				(end -0.635 6.985)
 				(stroke
 					(width 0)
 					(type default)
@@ -1238,8 +928,8 @@
 				)
 			)
 			(rectangle
-				(start 0.635 1.905)
-				(end 0.635 2.54)
+				(start -0.635 5.08)
+				(end -0.635 5.715)
 				(stroke
 					(width 0)
 					(type default)
@@ -1249,8 +939,8 @@
 				)
 			)
 			(rectangle
-				(start 0.635 3.175)
-				(end 0.635 3.81)
+				(start -0.635 4.445)
+				(end -0.635 3.81)
 				(stroke
 					(width 0)
 					(type default)
@@ -1260,8 +950,8 @@
 				)
 			)
 			(rectangle
-				(start 0.635 4.445)
-				(end 0.635 5.08)
+				(start -0.635 2.54)
+				(end -0.635 3.175)
 				(stroke
 					(width 0)
 					(type default)
@@ -1271,8 +961,63 @@
 				)
 			)
 			(rectangle
-				(start 0.635 5.715)
-				(end 0.635 6.35)
+				(start -0.635 1.27)
+				(end -0.635 1.905)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -0.635 0)
+				(end -0.635 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -0.635 -1.27)
+				(end -0.635 -0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -0.635 -2.54)
+				(end -0.635 -1.905)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -0.635 -3.81)
+				(end -0.635 -3.175)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -0.635 -5.08)
+				(end -0.635 -4.445)
 				(stroke
 					(width 0)
 					(type default)
@@ -1293,8 +1038,8 @@
 				)
 			)
 			(rectangle
-				(start 2.54 -2.54)
-				(end 1.27 -2.54)
+				(start 0.635 5.715)
+				(end 0.635 6.35)
 				(stroke
 					(width 0)
 					(type default)
@@ -1304,8 +1049,8 @@
 				)
 			)
 			(rectangle
-				(start 2.54 -1.27)
-				(end 1.27 -1.27)
+				(start 0.635 4.445)
+				(end 0.635 5.08)
 				(stroke
 					(width 0)
 					(type default)
@@ -1315,8 +1060,74 @@
 				)
 			)
 			(rectangle
-				(start 2.54 2.54)
-				(end 1.27 2.54)
+				(start 0.635 3.175)
+				(end 0.635 3.81)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.635 1.905)
+				(end 0.635 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.635 0.635)
+				(end 0.635 1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.635 -0.635)
+				(end 0.635 0)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.635 -1.905)
+				(end 0.635 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.635 -3.175)
+				(end 0.635 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 0.635 -4.445)
+				(end 0.635 -3.81)
 				(stroke
 					(width 0)
 					(type default)
@@ -1337,8 +1148,187 @@
 				)
 			)
 			(rectangle
-				(start 7.62 -2.54)
-				(end 6.35 -2.54)
+				(start 2.54 2.54)
+				(end 1.27 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 -1.27)
+				(end 1.27 -1.27)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 -2.54)
+				(end 1.27 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 3.81) (xy 2.54 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 3.81) (xy 5.08 3.175) (xy 5.08 4.445) (xy 3.81 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 2.54) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -1.27) (xy 2.54 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.81 -2.54) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.318 4.064) (xy 4.699 3.429)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.318 -2.794) (xy 4.699 -2.159)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.572 4.191) (xy 5.08 3.429)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 4.572 -2.921) (xy 5.08 -2.159)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 3.81) (xy 6.35 3.81) (xy 6.35 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 2.54) (xy 5.08 2.54) (xy 3.81 3.175) (xy 3.81 1.905) (xy 5.08 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 -1.27) (xy 5.08 -1.27) (xy 3.81 -1.905) (xy 3.81 -0.635) (xy 5.08 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 -1.27) (xy 6.35 -2.54) (xy 5.08 -2.54) (xy 5.08 -1.905) (xy 3.81 -2.54) (xy 5.08 -3.175)
+					(xy 5.08 -2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1358,26 +1348,19 @@
 					(type none)
 				)
 			)
-		)
-		(symbol "ISO1540DR_1_1"
-			(pin power_in line
-				(at -2.54 12.7 270)
-				(length 5.08)
-				(name "VCC1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(rectangle
+				(start 7.62 -2.54)
+				(end 6.35 -2.54)
+				(stroke
+					(width 0)
+					(type default)
 				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(fill
+					(type none)
 				)
 			)
+		)
+		(symbol "ISO1540DR_1_1"
 			(pin bidirectional line
 				(at -12.7 2.54 0)
 				(length 5.08)
@@ -1415,6 +1398,24 @@
 				)
 			)
 			(pin power_in line
+				(at -2.54 12.7 270)
+				(length 5.08)
+				(name "VCC1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
 				(at -2.54 -10.16 90)
 				(length 5.08)
 				(name "GND1"
@@ -1425,6 +1426,24 @@
 					)
 				)
 				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 12.7 270)
+				(length 5.08)
+				(name "VCC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1451,24 +1470,6 @@
 				)
 			)
 			(pin bidirectional line
-				(at 12.7 -2.54 180)
-				(length 5.08)
-				(name "SCL2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
 				(at 12.7 2.54 180)
 				(length 5.08)
 				(name "SDA2"
@@ -1486,17 +1487,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 2.54 12.7 270)
+			(pin bidirectional line
+				(at 12.7 -2.54 180)
 				(length 5.08)
-				(name "VCC2"
+				(name "SCL2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8"
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1505,5 +1506,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

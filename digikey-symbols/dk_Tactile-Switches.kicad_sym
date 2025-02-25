@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "1825910-6"
 		(pin_names
 			(offset 1.016)
@@ -145,32 +145,9 @@
 			)
 		)
 		(symbol "1825910-6_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -194,8 +171,30 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 2.54)
+					(xy -1.778 0) (xy -2.54 0)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -216,9 +215,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -326,6 +326,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "1825910-7"
 		(pin_names
@@ -470,32 +471,9 @@
 			)
 		)
 		(symbol "1825910-7_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -519,8 +497,30 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 2.54)
+					(xy -1.778 0) (xy -2.54 0)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -541,9 +541,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -651,6 +652,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "B3F-1000"
 		(pin_names
@@ -795,32 +797,9 @@
 			)
 		)
 		(symbol "B3F-1000_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -844,8 +823,30 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 2.54)
+					(xy -1.778 0) (xy -2.54 0)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -866,9 +867,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -976,6 +978,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "B3F-1052"
 		(pin_names
@@ -1120,32 +1123,9 @@
 			)
 		)
 		(symbol "B3F-1052_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -1169,8 +1149,30 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 2.54)
+					(xy -1.778 0) (xy -2.54 0)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -1191,9 +1193,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1301,6 +1304,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "B3U-1000P"
 		(pin_names
@@ -1445,17 +1449,6 @@
 			)
 		)
 		(symbol "B3U-1000P_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 0) (xy -1.778 0)
@@ -1472,6 +1465,17 @@
 				(pts
 					(xy -1.778 1.27) (xy 1.778 1.27)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -1504,10 +1508,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 2.54 0) (xy 1.778 0)
-				)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -1516,9 +1519,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 0) (xy 1.778 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1566,6 +1570,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "FSM4JSMATR"
 		(pin_names
@@ -1710,32 +1715,9 @@
 			)
 		)
 		(symbol "FSM4JSMATR_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -1759,8 +1741,30 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 2.54)
+					(xy -1.778 0) (xy -2.54 0)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -1781,9 +1785,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1891,6 +1896,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MJTP1230"
 		(pin_names
@@ -2035,32 +2041,9 @@
 			)
 		)
 		(symbol "MJTP1230_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -2084,8 +2067,30 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 2.54)
+					(xy -1.778 0) (xy -2.54 0)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -2106,9 +2111,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -2216,6 +2222,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "PTS645SM43SMTR92_LFS"
 		(pin_names
@@ -2360,32 +2367,9 @@
 			)
 		)
 		(symbol "PTS645SM43SMTR92_LFS_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -2409,8 +2393,30 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 2.54)
+					(xy -1.778 0) (xy -2.54 0)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -2431,9 +2437,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -2541,6 +2548,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TL3315NF160Q"
 		(pin_names
@@ -2685,32 +2693,9 @@
 			)
 		)
 		(symbol "TL3315NF160Q_0_1"
-			(circle
-				(center -1.524 0)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -2.54 2.54) (xy -2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.778 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -2734,8 +2719,30 @@
 			)
 			(polyline
 				(pts
-					(xy 2.54 -2.54) (xy 2.54 2.54)
+					(xy -1.778 0) (xy -2.54 0)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -1.524 0)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 0)
+				(radius 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -2756,9 +2763,10 @@
 					(type none)
 				)
 			)
-			(circle
-				(center 1.524 0)
-				(radius 0.254)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -2866,5 +2874,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

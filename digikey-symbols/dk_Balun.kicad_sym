@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "ETC1-1-13TR"
 		(pin_names
 			(offset 0)
@@ -157,10 +157,10 @@
 					(type background)
 				)
 			)
-			(arc
-				(start -4.445 2.54)
-				(mid -3.81 1.9077)
-				(end -3.175 2.54)
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -4.445 -2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -180,10 +180,10 @@
 					(type none)
 				)
 			)
-			(arc
-				(start -3.175 -2.54)
-				(mid -3.81 -1.9077)
-				(end -4.445 -2.54)
+			(polyline
+				(pts
+					(xy -4.445 2.54) (xy -5.08 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -194,8 +194,8 @@
 			)
 			(arc
 				(start -3.175 2.54)
-				(mid -2.54 1.9077)
-				(end -1.905 2.54)
+				(mid -3.81 1.9077)
+				(end -4.445 2.54)
 				(stroke
 					(width 0)
 					(type default)
@@ -205,8 +205,8 @@
 				)
 			)
 			(arc
-				(start -1.905 -2.54)
-				(mid -2.54 -1.9077)
+				(start -4.445 -2.54)
+				(mid -3.81 -1.9077)
 				(end -3.175 -2.54)
 				(stroke
 					(width 0)
@@ -218,8 +218,8 @@
 			)
 			(arc
 				(start -1.905 2.54)
-				(mid -1.27 1.9077)
-				(end -0.635 2.54)
+				(mid -2.54 1.9077)
+				(end -3.175 2.54)
 				(stroke
 					(width 0)
 					(type default)
@@ -229,8 +229,8 @@
 				)
 			)
 			(arc
-				(start -0.635 -2.54)
-				(mid -1.27 -1.9077)
+				(start -3.175 -2.54)
+				(mid -2.54 -1.9077)
 				(end -1.905 -2.54)
 				(stroke
 					(width 0)
@@ -242,7 +242,55 @@
 			)
 			(arc
 				(start -0.635 2.54)
+				(mid -1.27 1.9077)
+				(end -1.905 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -1.905 -2.54)
+				(mid -1.27 -1.9077)
+				(end -0.635 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0.635 2.54)
 				(mid 0 1.9077)
+				(end -0.635 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.635 -2.54)
+				(mid 0 -1.9077)
+				(end 0.635 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.905 2.54)
+				(mid 1.27 1.9077)
 				(end 0.635 2.54)
 				(stroke
 					(width 0)
@@ -252,10 +300,10 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -5.08 -2.54) (xy -4.445 -2.54)
-				)
+			(arc
+				(start 0.635 -2.54)
+				(mid 1.27 -1.9077)
+				(end 1.905 -2.54)
 				(stroke
 					(width 0)
 					(type default)
@@ -264,10 +312,57 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -4.445 2.54) (xy -5.08 2.54)
+			(arc
+				(start 3.175 2.54)
+				(mid 2.54 1.9077)
+				(end 1.905 2.54)
+				(stroke
+					(width 0)
+					(type default)
 				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.905 -2.54)
+				(mid 2.54 -1.9077)
+				(end 3.175 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 4.445 2.54)
+				(mid 3.81 1.9077)
+				(end 3.175 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.175 -2.54)
+				(mid 3.81 -1.9077)
+				(end 4.445 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 4.3942 3.302)
+				(radius 0.0762)
 				(stroke
 					(width 0)
 					(type default)
@@ -292,101 +387,6 @@
 				(pts
 					(xy 5.08 -2.54) (xy 4.445 -2.54)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0.635 -2.54)
-				(mid 0 -1.9077)
-				(end -0.635 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0.635 2.54)
-				(mid 1.27 1.9077)
-				(end 1.905 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 1.905 -2.54)
-				(mid 1.27 -1.9077)
-				(end 0.635 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 1.905 2.54)
-				(mid 2.54 1.9077)
-				(end 3.175 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 3.175 -2.54)
-				(mid 2.54 -1.9077)
-				(end 1.905 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 3.175 2.54)
-				(mid 3.81 1.9077)
-				(end 4.445 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 4.3942 3.302)
-				(radius 0.0762)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 4.445 -2.54)
-				(mid 3.81 -1.9077)
-				(end 3.175 -2.54)
 				(stroke
 					(width 0)
 					(type default)
@@ -434,7 +434,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 -2.54 180)
+				(at 7.62 2.54 180)
 				(length 2.54)
 				(name "~"
 					(effects
@@ -443,7 +443,7 @@
 						)
 					)
 				)
-				(number "3"
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -470,7 +470,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 2.54 180)
+				(at 7.62 -2.54 180)
 				(length 2.54)
 				(name "~"
 					(effects
@@ -479,7 +479,7 @@
 						)
 					)
 				)
-				(number "5"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -488,6 +488,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "MABA-007159-000000"
 		(pin_names
@@ -643,101 +644,6 @@
 					(type background)
 				)
 			)
-			(arc
-				(start -4.445 2.54)
-				(mid -3.81 1.9077)
-				(end -3.175 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -4.4196 3.2766)
-				(radius 0.0762)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -3.175 -2.54)
-				(mid -3.81 -1.9077)
-				(end -4.445 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -3.175 2.54)
-				(mid -2.54 1.9077)
-				(end -1.905 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.905 -2.54)
-				(mid -2.54 -1.9077)
-				(end -3.175 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.905 2.54)
-				(mid -1.27 1.9077)
-				(end -0.635 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -0.635 -2.54)
-				(mid -1.27 -1.9077)
-				(end -1.905 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -0.635 2.54)
-				(mid 0 1.9077)
-				(end 0.635 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -4.445 -2.54)
@@ -762,6 +668,185 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -4.4196 3.2766)
+				(radius 0.0762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.175 2.54)
+				(mid -3.81 1.9077)
+				(end -4.445 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -4.445 -2.54)
+				(mid -3.81 -1.9077)
+				(end -3.175 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -1.905 2.54)
+				(mid -2.54 1.9077)
+				(end -3.175 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -3.175 -2.54)
+				(mid -2.54 -1.9077)
+				(end -1.905 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.635 2.54)
+				(mid -1.27 1.9077)
+				(end -1.905 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -1.905 -2.54)
+				(mid -1.27 -1.9077)
+				(end -0.635 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0.635 2.54)
+				(mid 0 1.9077)
+				(end -0.635 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.635 -2.54)
+				(mid 0 -1.9077)
+				(end 0.635 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.905 2.54)
+				(mid 1.27 1.9077)
+				(end 0.635 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0.635 -2.54)
+				(mid 1.27 -1.9077)
+				(end 1.905 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.175 2.54)
+				(mid 2.54 1.9077)
+				(end 1.905 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.905 -2.54)
+				(mid 2.54 -1.9077)
+				(end 3.175 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 4.445 2.54)
+				(mid 3.81 1.9077)
+				(end 3.175 2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.175 -2.54)
+				(mid 3.81 -1.9077)
+				(end 4.445 -2.54)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 4.445 2.54) (xy 5.08 2.54)
@@ -774,105 +859,21 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 4.4958 3.3274)
+				(radius 0.0762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -2.54) (xy 4.445 -2.54)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0.635 -2.54)
-				(mid 0 -1.9077)
-				(end -0.635 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0.635 2.54)
-				(mid 1.27 1.9077)
-				(end 1.905 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 1.905 -2.54)
-				(mid 1.27 -1.9077)
-				(end 0.635 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 1.905 2.54)
-				(mid 2.54 1.9077)
-				(end 3.175 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 3.175 -2.54)
-				(mid 2.54 -1.9077)
-				(end 1.905 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 3.175 2.54)
-				(mid 3.81 1.9077)
-				(end 4.445 2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 4.445 -2.54)
-				(mid 3.81 -1.9077)
-				(end 3.175 -2.54)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 4.4958 3.3274)
-				(radius 0.0762)
 				(stroke
 					(width 0)
 					(type default)
@@ -903,6 +904,42 @@
 			)
 		)
 		(symbol "MABA-007159-000000_1_1"
+			(pin passive line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin passive line
 				(at 7.62 2.54 180)
 				(length 2.54)
@@ -939,42 +976,7 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -7.62 -2.54 0)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -7.62 2.54 0)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 		)
+		(embedded_fonts no)
 	)
 )

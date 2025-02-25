@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "BAT54C-7-F"
 		(pin_names
 			(offset 0.0254)
@@ -147,26 +147,14 @@
 		(symbol "BAT54C-7-F_0_1"
 			(polyline
 				(pts
-					(xy 1.27 -1.27) (xy 1.27 -3.81)
+					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
 				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 1.27) (xy 1.27 3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
+					(type outline)
 				)
 			)
 			(polyline
@@ -183,14 +171,26 @@
 			)
 			(polyline
 				(pts
-					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
+					(xy 1.27 1.27) (xy 1.27 3.81)
 				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type outline)
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 		)
@@ -262,6 +262,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BAT54C_Obsolete"
 		(pin_names
@@ -409,26 +410,14 @@
 		(symbol "BAT54C_Obsolete_0_1"
 			(polyline
 				(pts
-					(xy 1.27 -1.27) (xy 1.27 -3.81)
+					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
 				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 1.27) (xy 1.27 3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
+					(type outline)
 				)
 			)
 			(polyline
@@ -445,14 +434,26 @@
 			)
 			(polyline
 				(pts
-					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
+					(xy 1.27 1.27) (xy 1.27 3.81)
 				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type outline)
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 		)
@@ -524,6 +525,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BAT54S-7-F"
 		(pin_names
@@ -671,6 +673,18 @@
 		(symbol "BAT54S-7-F_0_1"
 			(polyline
 				(pts
+					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
 					(xy -1.27 -1.27) (xy -1.27 -3.81)
 				)
 				(stroke
@@ -691,18 +705,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
 				)
 			)
 			(polyline
@@ -786,6 +788,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BAT54SLT1G"
 		(pin_names
@@ -932,6 +935,18 @@
 		(symbol "BAT54SLT1G_0_1"
 			(polyline
 				(pts
+					(xy 0 1.27) (xy 0 3.81) (xy 1.905 2.54) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
 					(xy 0 -1.27) (xy 0 -3.81)
 				)
 				(stroke
@@ -945,6 +960,30 @@
 			(polyline
 				(pts
 					(xy 1.905 1.27) (xy 1.905 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.905 -3.81) (xy 1.905 -1.27) (xy 0 -2.54) (xy 1.905 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 1.905 2.54)
 				)
 				(stroke
 					(width 0)
@@ -976,42 +1015,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.54 2.54) (xy 1.905 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 1.27) (xy 0 3.81) (xy 1.905 2.54) (xy 0 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.905 -3.81) (xy 1.905 -1.27) (xy 0 -2.54) (xy 1.905 -3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
 				)
 			)
 		)
@@ -1071,6 +1074,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BAV99_Obsolete"
 		(pin_names
@@ -1218,6 +1222,18 @@
 		(symbol "BAV99_Obsolete_0_1"
 			(polyline
 				(pts
+					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
 					(xy -1.27 -1.27) (xy -1.27 -3.81)
 				)
 				(stroke
@@ -1238,18 +1254,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 3.81) (xy -1.27 1.27) (xy 1.27 2.54) (xy -1.27 3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
 				)
 			)
 			(polyline
@@ -1333,5 +1337,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

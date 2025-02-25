@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "13R106C"
 		(pin_names
 			(offset 1.016)
@@ -146,9 +146,9 @@
 		)
 		(symbol "13R106C_0_1"
 			(arc
-				(start -3.556 0)
-				(mid -2.1694 -0.8461)
-				(end -1.1938 0.4318)
+				(start -1.1938 0.4318)
+				(mid -2.1804 -0.8482)
+				(end -3.556 0)
 				(stroke
 					(width 0)
 					(type default)
@@ -159,31 +159,19 @@
 			)
 			(arc
 				(start -2.2098 0.508)
+				(mid -1.5821 0.8598)
+				(end -1.1938 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -1.4478 -0.762)
 				(mid -2.0918 -0.2848)
-				(end -1.4478 -0.762)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.4732 -0.762)
-				(mid -0.4347 -0.6489)
-				(end 0.0508 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.1938 0.254)
-				(mid -1.5764 0.8583)
 				(end -2.2098 0.508)
 				(stroke
 					(width 0)
@@ -194,9 +182,21 @@
 				)
 			)
 			(arc
+				(start 0.0508 0.254)
+				(mid -0.4438 -0.655)
+				(end -1.4732 -0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
 				(start -0.9398 0.508)
-				(mid -0.8218 -0.2848)
-				(end -0.1778 -0.762)
+				(mid -0.3121 0.8598)
+				(end 0.0762 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -206,20 +206,8 @@
 				)
 			)
 			(arc
-				(start -0.2032 -0.762)
-				(mid 0.8353 -0.6489)
-				(end 1.3208 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0.0762 0.254)
-				(mid -0.3064 0.8583)
+				(start -0.1778 -0.762)
+				(mid -0.8219 -0.2849)
 				(end -0.9398 0.508)
 				(stroke
 					(width 0)
@@ -230,9 +218,21 @@
 				)
 			)
 			(arc
+				(start 1.3208 0.254)
+				(mid 0.8262 -0.655)
+				(end -0.2032 -0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
 				(start 0.3302 0.508)
-				(mid 0.4482 -0.2848)
-				(end 1.0922 -0.762)
+				(mid 0.9579 0.8598)
+				(end 1.3462 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -242,20 +242,8 @@
 				)
 			)
 			(arc
-				(start 1.0668 -0.762)
-				(mid 2.1053 -0.6489)
-				(end 2.5908 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 1.3462 0.254)
-				(mid 0.9636 0.8583)
+				(start 1.0922 -0.762)
+				(mid 0.4481 -0.2849)
 				(end 0.3302 0.508)
 				(stroke
 					(width 0)
@@ -266,9 +254,9 @@
 				)
 			)
 			(arc
-				(start 1.5748 0.4318)
-				(mid 2.3727 -0.7843)
-				(end 3.5814 0)
+				(start 2.5908 0.254)
+				(mid 2.096 -0.6545)
+				(end 1.0668 -0.762)
 				(stroke
 					(width 0)
 					(type default)
@@ -278,9 +266,21 @@
 				)
 			)
 			(arc
-				(start 2.6162 0.254)
-				(mid 2.2336 0.8583)
-				(end 1.6002 0.508)
+				(start 1.6002 0.508)
+				(mid 2.2283 0.8602)
+				(end 2.6162 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.5814 0)
+				(mid 2.3631 -0.7825)
+				(end 1.5748 0.4318)
 				(stroke
 					(width 0)
 					(type default)
@@ -328,6 +328,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "82103C"
 		(pin_names
@@ -473,9 +474,9 @@
 		)
 		(symbol "82103C_0_1"
 			(arc
-				(start -3.556 0)
-				(mid -2.1694 -0.8461)
-				(end -1.1938 0.4318)
+				(start -1.1938 0.4318)
+				(mid -2.1804 -0.8482)
+				(end -3.556 0)
 				(stroke
 					(width 0)
 					(type default)
@@ -486,31 +487,19 @@
 			)
 			(arc
 				(start -2.2098 0.508)
+				(mid -1.5821 0.8598)
+				(end -1.1938 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -1.4478 -0.762)
 				(mid -2.0918 -0.2848)
-				(end -1.4478 -0.762)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.4732 -0.762)
-				(mid -0.4347 -0.6489)
-				(end 0.0508 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.1938 0.254)
-				(mid -1.5764 0.8583)
 				(end -2.2098 0.508)
 				(stroke
 					(width 0)
@@ -521,9 +510,21 @@
 				)
 			)
 			(arc
+				(start 0.0508 0.254)
+				(mid -0.4438 -0.655)
+				(end -1.4732 -0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
 				(start -0.9398 0.508)
-				(mid -0.8218 -0.2848)
-				(end -0.1778 -0.762)
+				(mid -0.3121 0.8598)
+				(end 0.0762 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -533,20 +534,8 @@
 				)
 			)
 			(arc
-				(start -0.2032 -0.762)
-				(mid 0.8353 -0.6489)
-				(end 1.3208 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0.0762 0.254)
-				(mid -0.3064 0.8583)
+				(start -0.1778 -0.762)
+				(mid -0.8219 -0.2849)
 				(end -0.9398 0.508)
 				(stroke
 					(width 0)
@@ -557,9 +546,21 @@
 				)
 			)
 			(arc
+				(start 1.3208 0.254)
+				(mid 0.8262 -0.655)
+				(end -0.2032 -0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
 				(start 0.3302 0.508)
-				(mid 0.4482 -0.2848)
-				(end 1.0922 -0.762)
+				(mid 0.9579 0.8598)
+				(end 1.3462 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -569,20 +570,8 @@
 				)
 			)
 			(arc
-				(start 1.0668 -0.762)
-				(mid 2.1053 -0.6489)
-				(end 2.5908 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 1.3462 0.254)
-				(mid 0.9636 0.8583)
+				(start 1.0922 -0.762)
+				(mid 0.4481 -0.2849)
 				(end 0.3302 0.508)
 				(stroke
 					(width 0)
@@ -593,9 +582,9 @@
 				)
 			)
 			(arc
-				(start 1.5748 0.4318)
-				(mid 2.3727 -0.7843)
-				(end 3.5814 0)
+				(start 2.5908 0.254)
+				(mid 2.096 -0.6545)
+				(end 1.0668 -0.762)
 				(stroke
 					(width 0)
 					(type default)
@@ -605,9 +594,21 @@
 				)
 			)
 			(arc
-				(start 2.6162 0.254)
-				(mid 2.2336 0.8583)
-				(end 1.6002 0.508)
+				(start 1.6002 0.508)
+				(mid 2.2283 0.8602)
+				(end 2.6162 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.5814 0)
+				(mid 2.3631 -0.7825)
+				(end 1.5748 0.4318)
 				(stroke
 					(width 0)
 					(type default)
@@ -655,6 +656,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "82473C"
 		(pin_names
@@ -800,9 +802,9 @@
 		)
 		(symbol "82473C_0_1"
 			(arc
-				(start -3.556 0)
-				(mid -2.1694 -0.8461)
-				(end -1.1938 0.4318)
+				(start -1.1938 0.4318)
+				(mid -2.1804 -0.8482)
+				(end -3.556 0)
 				(stroke
 					(width 0)
 					(type default)
@@ -813,31 +815,19 @@
 			)
 			(arc
 				(start -2.2098 0.508)
+				(mid -1.5821 0.8598)
+				(end -1.1938 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -1.4478 -0.762)
 				(mid -2.0918 -0.2848)
-				(end -1.4478 -0.762)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.4732 -0.762)
-				(mid -0.4347 -0.6489)
-				(end 0.0508 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start -1.1938 0.254)
-				(mid -1.5764 0.8583)
 				(end -2.2098 0.508)
 				(stroke
 					(width 0)
@@ -848,9 +838,21 @@
 				)
 			)
 			(arc
+				(start 0.0508 0.254)
+				(mid -0.4438 -0.655)
+				(end -1.4732 -0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
 				(start -0.9398 0.508)
-				(mid -0.8218 -0.2848)
-				(end -0.1778 -0.762)
+				(mid -0.3121 0.8598)
+				(end 0.0762 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -860,20 +862,8 @@
 				)
 			)
 			(arc
-				(start -0.2032 -0.762)
-				(mid 0.8353 -0.6489)
-				(end 1.3208 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 0.0762 0.254)
-				(mid -0.3064 0.8583)
+				(start -0.1778 -0.762)
+				(mid -0.8219 -0.2849)
 				(end -0.9398 0.508)
 				(stroke
 					(width 0)
@@ -884,9 +874,21 @@
 				)
 			)
 			(arc
+				(start 1.3208 0.254)
+				(mid 0.8262 -0.655)
+				(end -0.2032 -0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
 				(start 0.3302 0.508)
-				(mid 0.4482 -0.2848)
-				(end 1.0922 -0.762)
+				(mid 0.9579 0.8598)
+				(end 1.3462 0.254)
 				(stroke
 					(width 0)
 					(type default)
@@ -896,20 +898,8 @@
 				)
 			)
 			(arc
-				(start 1.0668 -0.762)
-				(mid 2.1053 -0.6489)
-				(end 2.5908 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 1.3462 0.254)
-				(mid 0.9636 0.8583)
+				(start 1.0922 -0.762)
+				(mid 0.4481 -0.2849)
 				(end 0.3302 0.508)
 				(stroke
 					(width 0)
@@ -920,9 +910,9 @@
 				)
 			)
 			(arc
-				(start 1.5748 0.4318)
-				(mid 2.3727 -0.7843)
-				(end 3.5814 0)
+				(start 2.5908 0.254)
+				(mid 2.096 -0.6545)
+				(end 1.0668 -0.762)
 				(stroke
 					(width 0)
 					(type default)
@@ -932,9 +922,21 @@
 				)
 			)
 			(arc
-				(start 2.6162 0.254)
-				(mid 2.2336 0.8583)
-				(end 1.6002 0.508)
+				(start 1.6002 0.508)
+				(mid 2.2283 0.8602)
+				(end 2.6162 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.5814 0)
+				(mid 2.3631 -0.7825)
+				(end 1.5748 0.4318)
 				(stroke
 					(width 0)
 					(type default)
@@ -982,5 +984,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

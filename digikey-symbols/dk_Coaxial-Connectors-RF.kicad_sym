@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "0734120114"
 		(pin_names
 			(offset 1.016)
@@ -147,18 +147,6 @@
 			)
 		)
 		(symbol "0734120114_0_1"
-			(arc
-				(start -1.27 0)
-				(mid -0.2651 -1.3081)
-				(end 1.27 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -171,8 +159,20 @@
 				)
 			)
 			(arc
-				(start 1.27 0.635)
-				(mid -0.2496 1.3256)
+				(start -1.27 0)
+				(mid -0.2519 1.325)
+				(end 1.27 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 -0.635)
+				(mid -0.2487 -1.3123)
 				(end -1.27 0)
 				(stroke
 					(width 0)
@@ -221,6 +221,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "142-0701-801"
 		(pin_names
@@ -367,18 +368,6 @@
 			)
 		)
 		(symbol "142-0701-801_1_1"
-			(arc
-				(start -1.27 0)
-				(mid -0.2651 -1.3081)
-				(end 1.27 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -391,9 +380,9 @@
 				)
 			)
 			(arc
-				(start 1.27 0.635)
-				(mid -0.2496 1.3256)
-				(end -1.27 0)
+				(start -1.27 0)
+				(mid -0.2519 1.325)
+				(end 1.27 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -402,22 +391,16 @@
 					(type none)
 				)
 			)
-			(pin passive line
-				(at 5.08 0 180)
-				(length 4.445)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(arc
+				(start 1.27 -0.635)
+				(mid -0.2487 -1.3123)
+				(end -1.27 0)
+				(stroke
+					(width 0)
+					(type default)
 				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(fill
+					(type none)
 				)
 			)
 			(pin passive line
@@ -438,7 +421,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 4.445)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "1909763-1"
 		(pin_names
@@ -585,18 +587,6 @@
 			)
 		)
 		(symbol "1909763-1_1_1"
-			(arc
-				(start -1.27 0)
-				(mid -0.2651 -1.3081)
-				(end 1.27 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -609,8 +599,20 @@
 				)
 			)
 			(arc
-				(start 1.27 0.635)
-				(mid -0.2496 1.3256)
+				(start -1.27 0)
+				(mid -0.2519 1.325)
+				(end 1.27 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 -0.635)
+				(mid -0.2487 -1.3123)
 				(end -1.27 0)
 				(stroke
 					(width 0)
@@ -657,6 +659,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5-1814400-1"
 		(pin_names
@@ -803,18 +806,6 @@
 			)
 		)
 		(symbol "5-1814400-1_1_1"
-			(arc
-				(start -1.27 0)
-				(mid -0.2651 -1.3081)
-				(end 1.27 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -827,8 +818,20 @@
 				)
 			)
 			(arc
-				(start 1.27 0.635)
-				(mid -0.2496 1.3256)
+				(start -1.27 0)
+				(mid -0.2519 1.325)
+				(end 1.27 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 -0.635)
+				(mid -0.2487 -1.3123)
 				(end -1.27 0)
 				(stroke
 					(width 0)
@@ -875,6 +878,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5-1814832-1"
 		(pin_names
@@ -1020,18 +1024,6 @@
 			)
 		)
 		(symbol "5-1814832-1_0_1"
-			(arc
-				(start -1.27 0)
-				(mid -0.2651 -1.3081)
-				(end 1.27 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -1044,8 +1036,20 @@
 				)
 			)
 			(arc
-				(start 1.27 0.635)
-				(mid -0.2496 1.3256)
+				(start -1.27 0)
+				(mid -0.2519 1.325)
+				(end 1.27 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 -0.635)
+				(mid -0.2487 -1.3123)
 				(end -1.27 0)
 				(stroke
 					(width 0)
@@ -1094,6 +1098,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "CONSMA001-SMD-G"
 		(pin_names
@@ -1240,18 +1245,6 @@
 			)
 		)
 		(symbol "CONSMA001-SMD-G_0_1"
-			(arc
-				(start -1.27 0)
-				(mid -0.2651 -1.3081)
-				(end 1.27 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -1264,8 +1257,20 @@
 				)
 			)
 			(arc
-				(start 1.27 0.635)
-				(mid -0.2496 1.3256)
+				(start -1.27 0)
+				(mid -0.2519 1.325)
+				(end 1.27 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 -0.635)
+				(mid -0.2487 -1.3123)
 				(end -1.27 0)
 				(stroke
 					(width 0)
@@ -1314,6 +1319,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "U_FL-R-SMT-1_10_"
 		(pin_names
@@ -1460,18 +1466,6 @@
 			)
 		)
 		(symbol "U_FL-R-SMT-1_10__1_1"
-			(arc
-				(start -1.27 0)
-				(mid -0.2651 -1.3081)
-				(end 1.27 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -1484,8 +1478,20 @@
 				)
 			)
 			(arc
-				(start 1.27 0.635)
-				(mid -0.2496 1.3256)
+				(start -1.27 0)
+				(mid -0.2519 1.325)
+				(end 1.27 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 -0.635)
+				(mid -0.2487 -1.3123)
 				(end -1.27 0)
 				(stroke
 					(width 0)
@@ -1532,6 +1538,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "U_FL-R-SMT_10_"
 		(pin_names
@@ -1678,18 +1685,6 @@
 			)
 		)
 		(symbol "U_FL-R-SMT_10__1_1"
-			(arc
-				(start -1.27 0)
-				(mid -0.2651 -1.3081)
-				(end 1.27 -0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(circle
 				(center 0 0)
 				(radius 0.635)
@@ -1702,8 +1697,20 @@
 				)
 			)
 			(arc
-				(start 1.27 0.635)
-				(mid -0.2496 1.3256)
+				(start -1.27 0)
+				(mid -0.2519 1.325)
+				(end 1.27 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 -0.635)
+				(mid -0.2487 -1.3123)
 				(end -1.27 0)
 				(stroke
 					(width 0)
@@ -1750,5 +1757,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

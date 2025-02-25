@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "CAP1188-1-CP-TR"
 		(pin_names
 			(offset 1.016)
@@ -178,17 +178,17 @@
 					)
 				)
 			)
-			(pin output line
-				(at 17.78 -7.62 180)
+			(pin bidirectional line
+				(at -17.78 12.7 0)
 				(length 2.54)
-				(name "LED6"
+				(name "WAKE/SPI_-MOSI"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "10"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -196,17 +196,17 @@
 					)
 				)
 			)
-			(pin output line
-				(at 17.78 -10.16 180)
+			(pin bidirectional line
+				(at -17.78 10.16 0)
 				(length 2.54)
-				(name "LED7"
+				(name "SMDATA/SPI_MSIO/SPI_MISO"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "11"
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -214,35 +214,17 @@
 					)
 				)
 			)
-			(pin output line
-				(at 17.78 -12.7 180)
+			(pin input line
+				(at -17.78 7.62 0)
 				(length 2.54)
-				(name "LED8"
+				(name "SMCLK/BC_-CLK/SPI_-CLK"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 17.78 -15.24 180)
-				(length 2.54)
-				(name "ALERT#"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "13"
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -359,24 +341,6 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 12.7 0)
-				(length 2.54)
-				(name "WAKE/SPI_-MOSI"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
 				(at -17.78 -10.16 0)
 				(length 2.54)
 				(name "CS3"
@@ -430,24 +394,6 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 0 22.86 270)
-				(length 2.54)
-				(name "VDD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "23"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin input line
 				(at -17.78 -17.78 0)
 				(length 2.54)
@@ -484,35 +430,17 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -17.78 10.16 0)
+			(pin power_in line
+				(at 0 22.86 270)
 				(length 2.54)
-				(name "SMDATA/SPI_MSIO/SPI_MISO"
+				(name "VDD"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -17.78 7.62 0)
-				(length 2.54)
-				(name "SMCLK/BC_-CLK/SPI_-CLK"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
+				(number "23"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -610,6 +538,79 @@
 					)
 				)
 			)
+			(pin output line
+				(at 17.78 -7.62 180)
+				(length 2.54)
+				(name "LED6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -10.16 180)
+				(length 2.54)
+				(name "LED7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -12.7 180)
+				(length 2.54)
+				(name "LED8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 17.78 -15.24 180)
+				(length 2.54)
+				(name "ALERT#"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 )

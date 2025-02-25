@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "VAOS-C402S9-BW_50"
 		(pin_names
 			(offset 0.254)
@@ -158,20 +158,21 @@
 					(type background)
 				)
 			)
-			(rectangle
-				(start -1.27 -4.064)
-				(end 1.27 -5.334)
+			(polyline
+				(pts
+					(xy -6.223 2.54) (xy -2.54 2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type outline)
+					(type none)
 				)
 			)
 			(polyline
 				(pts
-					(xy -6.223 2.54) (xy -2.54 2.54)
+					(xy -6.096 7.62) (xy 0 7.62) (xy 0 5.08)
 				)
 				(stroke
 					(width 0)
@@ -207,6 +208,113 @@
 			)
 			(polyline
 				(pts
+					(xy -5.969 -7.62) (xy 0 -7.62) (xy 0 -5.08)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 1.016) (xy -2.54 0.381) (xy -3.175 0.381) (xy -3.175 6.096) (xy -1.905 6.096) (xy -1.905 1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 0) (xy -1.27 0.635) (xy 1.27 0.635) (xy 1.905 0) (xy 1.27 -0.635) (xy -1.27 -0.635)
+					(xy -1.905 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.905 -0.889) (xy -2.54 -0.254) (xy -3.175 -0.254) (xy -3.175 -5.334) (xy -2.54 -5.334) (xy -1.905 -5.334)
+					(xy -1.905 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.064)
+				(end 1.27 -5.334)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start 1.27 4.826)
+				(end -1.27 6.096)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.905 1.016) (xy 2.54 0.381) (xy 3.175 0.381) (xy 3.175 6.096) (xy 1.905 6.096) (xy 1.905 1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.905 -0.889) (xy 2.54 -0.254) (xy 3.175 -0.254) (xy 3.175 -5.334) (xy 1.905 -5.334) (xy 1.905 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 5.08 -5.715)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
 					(xy 5.842 2.54) (xy 2.54 2.54)
 				)
 				(stroke
@@ -231,30 +339,6 @@
 			)
 			(polyline
 				(pts
-					(xy -6.096 7.62) (xy 0 7.62) (xy 0 5.08)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -5.969 -7.62) (xy 0 -7.62) (xy 0 -5.08)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 6.35 -6.35) (xy 6.35 -5.715) (xy 5.08 -5.715)
 				)
 				(stroke
@@ -265,110 +349,8 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -1.905 1.016) (xy -2.54 0.381) (xy -3.175 0.381) (xy -3.175 6.096) (xy -1.905 6.096) (xy -1.905 1.016)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.905 -0.889) (xy 2.54 -0.254) (xy 3.175 -0.254) (xy 3.175 -5.334) (xy 1.905 -5.334) (xy 1.905 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.905 1.016) (xy 2.54 0.381) (xy 3.175 0.381) (xy 3.175 6.096) (xy 1.905 6.096) (xy 1.905 1.016)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.905 -0.889) (xy -2.54 -0.254) (xy -3.175 -0.254) (xy -3.175 -5.334) (xy -2.54 -5.334) (xy -1.905 -5.334)
-					(xy -1.905 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.905 0) (xy -1.27 0.635) (xy 1.27 0.635) (xy 1.905 0) (xy 1.27 -0.635) (xy -1.27 -0.635)
-					(xy -1.905 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(rectangle
-				(start 1.27 4.826)
-				(end -1.27 6.096)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(circle
-				(center 5.08 -5.715)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
 		)
 		(symbol "VAOS-C402S9-BW_50_1_0"
-			(pin passive line
-				(at 2.54 -15.24 90)
-				(length 2.54)
-				(name "COM"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive line
 				(at -2.54 -15.24 90)
 				(length 2.54)
@@ -380,6 +362,24 @@
 					)
 				)
 				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -15.24 90)
+				(length 2.54)
+				(name "COM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -408,16 +408,16 @@
 				)
 			)
 			(pin input line
-				(at 10.16 -2.54 180)
+				(at -10.16 2.54 0)
 				(length 2.54)
-				(name "C"
+				(name "F"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "10"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -436,42 +436,6 @@
 					)
 				)
 				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 10.16 2.54 180)
-				(length 2.54)
-				(name "B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "13"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -10.16 2.54 0)
-				(length 2.54)
-				(name "F"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -516,6 +480,42 @@
 				)
 			)
 			(pin input line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
 				(at 10.16 -7.62 180)
 				(length 2.54)
 				(name "DP"
@@ -534,6 +534,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "VAOS-C561S9-BW_43_NonStock"
 		(pin_names
@@ -691,20 +692,21 @@
 					(type background)
 				)
 			)
-			(rectangle
-				(start -1.27 -4.064)
-				(end 1.27 -5.334)
+			(polyline
+				(pts
+					(xy -6.223 -2.54) (xy -2.54 -2.54)
+				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type outline)
+					(type none)
 				)
 			)
 			(polyline
 				(pts
-					(xy -6.223 -2.54) (xy -2.54 -2.54)
+					(xy -6.096 7.62) (xy 0 7.62) (xy 0 5.08)
 				)
 				(stroke
 					(width 0)
@@ -740,55 +742,7 @@
 			)
 			(polyline
 				(pts
-					(xy 5.842 -2.54) (xy 2.54 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.842 2.54) (xy 2.54 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -6.096 7.62) (xy 0 7.62) (xy 0 5.08)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy -5.969 -7.62) (xy 0 -7.62) (xy 0 -5.08)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 6.35 -6.35) (xy 6.35 -5.715) (xy 5.08 -5.715)
 				)
 				(stroke
 					(width 0)
@@ -812,19 +766,8 @@
 			)
 			(polyline
 				(pts
-					(xy 1.905 -0.889) (xy 2.54 -0.254) (xy 3.175 -0.254) (xy 3.175 -5.334) (xy 1.905 -5.334) (xy 1.905 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.905 1.016) (xy 2.54 0.381) (xy 3.175 0.381) (xy 3.175 6.096) (xy 1.905 6.096) (xy 1.905 1.016)
+					(xy -1.905 0) (xy -1.27 0.635) (xy 1.27 0.635) (xy 1.905 0) (xy 1.27 -0.635) (xy -1.27 -0.635)
+					(xy -1.905 0)
 				)
 				(stroke
 					(width 0)
@@ -847,11 +790,9 @@
 					(type outline)
 				)
 			)
-			(polyline
-				(pts
-					(xy -1.905 0) (xy -1.27 0.635) (xy 1.27 0.635) (xy 1.905 0) (xy 1.27 -0.635) (xy -1.27 -0.635)
-					(xy -1.905 0)
-				)
+			(rectangle
+				(start -1.27 -4.064)
+				(end 1.27 -5.334)
 				(stroke
 					(width 0)
 					(type default)
@@ -871,6 +812,30 @@
 					(type outline)
 				)
 			)
+			(polyline
+				(pts
+					(xy 1.905 1.016) (xy 2.54 0.381) (xy 3.175 0.381) (xy 3.175 6.096) (xy 1.905 6.096) (xy 1.905 1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.905 -0.889) (xy 2.54 -0.254) (xy 3.175 -0.254) (xy 3.175 -5.334) (xy 1.905 -5.334) (xy 1.905 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
 			(circle
 				(center 5.08 -5.715)
 				(radius 0.635)
@@ -880,6 +845,42 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.842 2.54) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.842 -2.54) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 6.35 -6.35) (xy 6.35 -5.715) (xy 5.08 -5.715)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 		)
@@ -923,16 +924,34 @@
 		)
 		(symbol "VAOS-C561S9-BW_43_NonStock_1_1"
 			(pin input line
-				(at -10.16 -2.54 0)
+				(at -10.16 7.62 0)
 				(length 2.54)
-				(name "E"
+				(name "A"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "1"
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "F"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -959,6 +978,24 @@
 				)
 			)
 			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
 				(at -10.16 -7.62 0)
 				(length 2.54)
 				(name "D"
@@ -969,6 +1006,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1012,60 +1067,7 @@
 					)
 				)
 			)
-			(pin input line
-				(at 10.16 2.54 180)
-				(length 2.54)
-				(name "B"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -10.16 7.62 0)
-				(length 2.54)
-				(name "A"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -10.16 2.54 0)
-				(length 2.54)
-				(name "F"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 		)
+		(embedded_fonts no)
 	)
 )

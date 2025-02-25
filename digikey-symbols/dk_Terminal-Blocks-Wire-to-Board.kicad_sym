@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "1935161"
 		(pin_names
 			(offset 1.016)
@@ -169,6 +169,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 0.635 0) (xy -0.635 0)
@@ -197,17 +208,6 @@
 				(pts
 					(xy 2.54 0.635) (xy 2.54 -0.635)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -266,6 +266,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC020162"
 		(pin_names
@@ -434,6 +435,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 0.635 0) (xy -0.635 0)
@@ -462,17 +474,6 @@
 				(pts
 					(xy 2.54 0.635) (xy 2.54 -0.635)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -529,6 +530,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC022162"
 		(pin_names
@@ -685,9 +687,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -696,10 +699,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -792,6 +794,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC023162"
 		(pin_names
@@ -948,9 +951,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -959,10 +963,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -1055,6 +1058,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC030162"
 		(pin_names
@@ -1223,6 +1227,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 0)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 0.635 0) (xy -0.635 0)
@@ -1259,6 +1274,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 0)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 4.445 0) (xy 5.715 0)
@@ -1275,28 +1301,6 @@
 				(pts
 					(xy 5.08 0.635) (xy 5.08 -0.635)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 0)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -1371,6 +1375,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC032162"
 		(pin_names
@@ -1527,9 +1532,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1538,10 +1544,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -1586,6 +1591,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 4.445 -2.54) (xy 5.715 -2.54)
@@ -1602,17 +1618,6 @@
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -1687,6 +1692,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC040162"
 		(pin_names
@@ -1843,9 +1849,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1854,10 +1861,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -1902,10 +1908,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -1942,28 +1970,6 @@
 				(pts
 					(xy 7.62 -1.905) (xy 7.62 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -2056,6 +2062,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC042162"
 		(pin_names
@@ -2212,9 +2219,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -2223,10 +2231,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -2271,10 +2278,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -2311,28 +2340,6 @@
 				(pts
 					(xy 7.62 -1.905) (xy 7.62 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -2425,6 +2432,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC050162"
 		(pin_names
@@ -2581,9 +2589,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -2592,10 +2601,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -2640,10 +2648,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -2688,6 +2718,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 9.525 -2.54) (xy 10.795 -2.54)
@@ -2704,39 +2745,6 @@
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -2847,6 +2855,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC052162"
 		(pin_names
@@ -3003,9 +3012,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -3014,10 +3024,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -3062,10 +3071,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -3110,6 +3141,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 9.525 -2.54) (xy 10.795 -2.54)
@@ -3126,39 +3168,6 @@
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -3269,6 +3278,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC060162"
 		(pin_names
@@ -3425,9 +3435,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -3436,10 +3447,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -3484,10 +3494,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -3532,10 +3564,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -3572,50 +3626,6 @@
 				(pts
 					(xy 12.7 -1.905) (xy 12.7 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -3744,6 +3754,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC062162"
 		(pin_names
@@ -3900,9 +3911,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -3911,10 +3923,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -3959,10 +3970,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -4007,10 +4040,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -4047,50 +4102,6 @@
 				(pts
 					(xy 12.7 -1.905) (xy 12.7 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -4219,6 +4230,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC070162"
 		(pin_names
@@ -4375,9 +4387,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -4386,10 +4399,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -4434,10 +4446,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -4482,10 +4516,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -4530,6 +4586,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 12.7 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 14.605 -2.54) (xy 15.875 -2.54)
@@ -4546,61 +4613,6 @@
 				(pts
 					(xy 15.24 -1.905) (xy 15.24 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 12.7 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -4747,6 +4759,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC072162"
 		(pin_names
@@ -4903,9 +4916,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -4914,10 +4928,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -4962,10 +4975,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -5010,10 +5045,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -5058,6 +5115,17 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 12.7 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 14.605 -2.54) (xy 15.875 -2.54)
@@ -5074,61 +5142,6 @@
 				(pts
 					(xy 15.24 -1.905) (xy 15.24 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 12.7 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -5275,6 +5288,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC080162"
 		(pin_names
@@ -5431,9 +5445,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -5442,10 +5457,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -5490,10 +5504,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -5538,10 +5574,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -5586,10 +5644,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 12.7 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 15.24 -1.905) (xy 15.24 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 15.24 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -5626,72 +5706,6 @@
 				(pts
 					(xy 17.78 -1.905) (xy 17.78 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 12.7 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 15.24 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -5856,6 +5870,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC082162"
 		(pin_names
@@ -6012,9 +6027,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -6023,10 +6039,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6071,10 +6086,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6119,10 +6156,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6167,10 +6226,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 12.7 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 15.24 -1.905) (xy 15.24 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 15.24 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6207,72 +6288,6 @@
 				(pts
 					(xy 17.78 -1.905) (xy 17.78 -3.175)
 				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 12.7 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 15.24 -2.54)
-				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6437,6 +6452,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC102162"
 		(pin_names
@@ -6593,9 +6609,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -6604,10 +6621,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6652,10 +6668,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6700,10 +6738,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6748,10 +6808,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 12.7 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 15.24 -1.905) (xy 15.24 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 15.24 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6796,10 +6878,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 17.78 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 20.32 -1.905) (xy 20.32 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 20.32 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -6845,94 +6949,6 @@
 				)
 			)
 			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 12.7 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 15.24 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 17.78 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 20.32 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
 				(center 22.86 -2.54)
 				(radius 0.635)
 				(stroke
@@ -6954,24 +6970,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 22.86 2.54 270)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7123,7 +7121,26 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 22.86 2.54 270)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC120162"
 		(pin_names
@@ -7280,9 +7297,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -7291,10 +7309,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -7339,10 +7356,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -7387,10 +7426,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -7435,10 +7496,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 12.7 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 15.24 -1.905) (xy 15.24 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 15.24 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -7483,10 +7566,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 17.78 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 20.32 -1.905) (xy 20.32 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 20.32 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -7531,10 +7636,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 22.86 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 25.4 -1.905) (xy 25.4 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 25.4 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -7580,116 +7707,6 @@
 				)
 			)
 			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 12.7 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 15.24 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 17.78 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 20.32 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 22.86 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 25.4 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
 				(center 27.94 -2.54)
 				(radius 0.635)
 				(stroke
@@ -7711,60 +7728,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 22.86 2.54 270)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 25.4 2.54 270)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 27.94 2.54 270)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7916,7 +7879,62 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 22.86 2.54 270)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 25.4 2.54 270)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 2.54 270)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "OSTTC122162"
 		(pin_names
@@ -8073,9 +8091,10 @@
 					(type background)
 				)
 			)
-			(circle
-				(center 0 -2.54)
-				(radius 0.635)
+			(polyline
+				(pts
+					(xy 0 -1.905) (xy 0 -3.175)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -8084,10 +8103,9 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 0 -1.905) (xy 0 -3.175)
-				)
+			(circle
+				(center 0 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -8132,10 +8150,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 2.54 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 5.08 -1.905) (xy 5.08 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 5.08 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -8180,10 +8220,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 7.62 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 10.16 -1.905) (xy 10.16 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 10.16 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -8228,10 +8290,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 12.7 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 15.24 -1.905) (xy 15.24 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 15.24 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -8276,10 +8360,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 17.78 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 20.32 -1.905) (xy 20.32 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 20.32 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -8324,10 +8430,32 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 22.86 -2.54)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
 					(xy 25.4 -1.905) (xy 25.4 -3.175)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 25.4 -2.54)
+				(radius 0.635)
 				(stroke
 					(width 0)
 					(type default)
@@ -8373,116 +8501,6 @@
 				)
 			)
 			(circle
-				(center 2.54 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 5.08 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 12.7 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 15.24 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 17.78 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 20.32 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 22.86 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 25.4 -2.54)
-				(radius 0.635)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
 				(center 27.94 -2.54)
 				(radius 0.635)
 				(stroke
@@ -8504,60 +8522,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 22.86 2.54 270)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 25.4 2.54 270)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 27.94 2.54 270)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -8709,6 +8673,61 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 22.86 2.54 270)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 25.4 2.54 270)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 27.94 2.54 270)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 )

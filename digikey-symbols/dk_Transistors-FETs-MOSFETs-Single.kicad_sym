@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "2N7000"
 		(pin_names
 			(offset 0)
@@ -146,51 +146,6 @@
 			)
 		)
 		(symbol "2N7000_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -203,9 +158,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -227,9 +193,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -240,8 +217,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -254,31 +254,7 @@
 		(symbol "2N7000_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -302,19 +278,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -338,6 +302,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -348,22 +336,16 @@
 					(type outline)
 				)
 			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
 				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -402,7 +384,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N7000TA"
 		(pin_names
@@ -548,51 +549,6 @@
 			)
 		)
 		(symbol "2N7000TA_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -605,9 +561,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -629,9 +596,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -642,8 +620,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -656,31 +657,7 @@
 		(symbol "2N7000TA_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -704,19 +681,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -740,6 +705,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -750,22 +739,16 @@
 					(type outline)
 				)
 			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
 				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -804,7 +787,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N7002"
 		(pin_names
@@ -950,51 +952,6 @@
 			)
 		)
 		(symbol "2N7002_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -1007,9 +964,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -1031,9 +999,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -1044,8 +1023,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1058,31 +1060,7 @@
 		(symbol "2N7002_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -1106,19 +1084,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -1142,6 +1108,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -1150,6 +1140,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -1163,24 +1165,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1206,7 +1190,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N7002-7-F"
 		(pin_names
@@ -1352,51 +1355,6 @@
 			)
 		)
 		(symbol "2N7002-7-F_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -1409,9 +1367,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -1433,9 +1402,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -1446,8 +1426,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1460,31 +1463,7 @@
 		(symbol "2N7002-7-F_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -1508,19 +1487,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -1544,6 +1511,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -1552,6 +1543,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -1565,24 +1568,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1608,7 +1593,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N7002K-T1-E3"
 		(pin_names
@@ -1745,51 +1749,6 @@
 			)
 		)
 		(symbol "2N7002K-T1-E3_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -1802,9 +1761,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -1826,9 +1796,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -1839,8 +1820,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -1853,31 +1857,7 @@
 		(symbol "2N7002K-T1-E3_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -1901,19 +1881,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -1937,6 +1905,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -1945,6 +1937,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -1958,24 +1962,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2001,7 +1987,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N7002LT1G"
 		(pin_names
@@ -2147,51 +2152,6 @@
 			)
 		)
 		(symbol "2N7002LT1G_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -2204,9 +2164,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -2228,9 +2199,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -2241,8 +2223,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -2255,31 +2260,7 @@
 		(symbol "2N7002LT1G_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -2303,19 +2284,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -2339,6 +2308,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -2347,6 +2340,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -2360,24 +2365,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2403,7 +2390,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "2N7002P_215"
 		(pin_names
@@ -2549,51 +2555,6 @@
 			)
 		)
 		(symbol "2N7002P_215_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -2606,9 +2567,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -2630,9 +2602,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -2643,8 +2626,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -2657,31 +2663,7 @@
 		(symbol "2N7002P_215_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -2705,19 +2687,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -2741,6 +2711,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -2749,6 +2743,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -2762,24 +2768,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2805,7 +2793,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "AO3401A"
 		(pin_names
@@ -2951,51 +2958,6 @@
 			)
 		)
 		(symbol "AO3401A_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -3008,9 +2970,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -3032,9 +3005,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -3045,8 +3029,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -3059,31 +3066,7 @@
 		(symbol "AO3401A_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -3107,7 +3090,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -3119,7 +3102,19 @@
 			)
 			(polyline
 				(pts
-					(xy 1.524 -0.3048) (xy 0.508 -0.3048)
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
 				)
 				(stroke
 					(width 0)
@@ -3153,6 +3148,18 @@
 					(type outline)
 				)
 			)
+			(polyline
+				(pts
+					(xy 1.524 -0.3048) (xy 0.508 -0.3048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin bidirectional line
 				(at -7.62 -2.54 0)
 				(length 2.54)
@@ -3164,24 +3171,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3207,7 +3196,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BS170"
 		(pin_names
@@ -3353,51 +3361,6 @@
 			)
 		)
 		(symbol "BS170_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -3410,9 +3373,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -3434,9 +3408,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -3447,8 +3432,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -3461,31 +3469,7 @@
 		(symbol "BS170_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -3509,19 +3493,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -3545,6 +3517,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -3555,22 +3551,16 @@
 					(type outline)
 				)
 			)
-			(pin bidirectional line
-				(at 0 5.08 270)
-				(length 2.54)
-				(name "D"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
 				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -3584,6 +3574,24 @@
 					)
 				)
 				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3610,6 +3618,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BSS123"
 		(pin_names
@@ -3755,51 +3764,6 @@
 			)
 		)
 		(symbol "BSS123_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -3812,9 +3776,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -3836,9 +3811,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -3849,8 +3835,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -3863,31 +3872,7 @@
 		(symbol "BSS123_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -3911,19 +3896,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -3947,6 +3920,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -3955,6 +3952,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -3968,24 +3977,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4011,7 +4002,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BSS138"
 		(pin_names
@@ -4157,51 +4167,6 @@
 			)
 		)
 		(symbol "BSS138_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -4214,9 +4179,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -4238,9 +4214,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -4251,8 +4238,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -4265,31 +4275,7 @@
 		(symbol "BSS138_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -4313,19 +4299,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -4349,6 +4323,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -4357,6 +4355,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -4370,24 +4380,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4413,7 +4405,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BSS138-7-F"
 		(pin_names
@@ -4559,51 +4570,6 @@
 			)
 		)
 		(symbol "BSS138-7-F_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -4616,9 +4582,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -4640,9 +4617,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -4653,8 +4641,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -4667,31 +4678,7 @@
 		(symbol "BSS138-7-F_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -4715,19 +4702,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -4751,6 +4726,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -4759,6 +4758,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -4772,24 +4783,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -4815,7 +4808,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BSS138LT1G"
 		(pin_names
@@ -4961,31 +4973,9 @@
 			)
 		)
 		(symbol "BSS138LT1G_0_1"
-			(circle
-				(center 0 -2.54)
-				(radius 0.1778)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.1778)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
 			(polyline
 				(pts
-					(xy -3.175 1.905) (xy -3.175 1.27)
+					(xy -5.08 -2.54) (xy -3.175 -2.54) (xy -3.175 1.27)
 				)
 				(stroke
 					(width 0)
@@ -5009,79 +4999,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 -2.54) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.905) (xy -2.54 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.905) (xy -0.635 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -0.635) (xy -2.54 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 0.635)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -0.635 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 1.27) (xy -2.54 1.905)
+					(xy -3.175 1.905) (xy -3.175 1.27)
 				)
 				(stroke
 					(width 0)
@@ -5117,7 +5035,7 @@
 			)
 			(polyline
 				(pts
-					(xy -0.635 -1.905) (xy 0 -1.905)
+					(xy -2.54 1.27) (xy -2.54 1.905)
 				)
 				(stroke
 					(width 0)
@@ -5129,7 +5047,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 1.27) (xy 1.27 1.27)
+					(xy -2.54 0) (xy -2.54 0.635)
 				)
 				(stroke
 					(width 0)
@@ -5141,31 +5059,7 @@
 			)
 			(polyline
 				(pts
-					(xy -5.08 -2.54) (xy -3.175 -2.54) (xy -3.175 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.635 0) (xy 0 0) (xy 0 -3.81)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.635 1.905) (xy 0 1.905) (xy 0 4.445)
+					(xy -2.54 0) (xy -0.635 0)
 				)
 				(stroke
 					(width 0)
@@ -5189,6 +5083,101 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -0.635) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.905) (xy -2.54 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.905) (xy -0.635 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 1.905) (xy 0 1.905) (xy 0 4.445)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 0) (xy 0 0) (xy 0 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.635 -1.905) (xy 0 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 2.54)
+				(radius 0.1778)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
 					(xy 0 2.54) (xy 0.635 2.54) (xy 0.635 -2.54) (xy 0 -2.54)
 				)
 				(stroke
@@ -5201,8 +5190,19 @@
 			)
 			(polyline
 				(pts
-					(xy 0.635 1.27) (xy 0 0.635) (xy 1.27 0.635) (xy 0.635 1.27)
+					(xy 0 1.27) (xy 1.27 1.27)
 				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.1778)
 				(stroke
 					(width 0)
 					(type default)
@@ -5212,8 +5212,20 @@
 				)
 			)
 			(circle
-				(center 0 2.54)
+				(center 0 -2.54)
 				(radius 0.1778)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.27) (xy 0 0.635) (xy 1.27 0.635) (xy 0.635 1.27)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -5254,24 +5266,6 @@
 				)
 			)
 			(pin bidirectional line
-				(at 0 -6.35 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
 				(at 0 6.35 270)
 				(length 2.54)
 				(name "D"
@@ -5289,7 +5283,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -6.35 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "BSS84"
 		(pin_names
@@ -5435,51 +5448,6 @@
 			)
 		)
 		(symbol "BSS84_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -5492,9 +5460,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -5516,9 +5495,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -5529,8 +5519,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -5543,31 +5556,7 @@
 		(symbol "BSS84_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -5591,7 +5580,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -5603,7 +5592,19 @@
 			)
 			(polyline
 				(pts
-					(xy 1.524 -0.2032) (xy 0.508 -0.2032)
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
 				)
 				(stroke
 					(width 0)
@@ -5635,6 +5636,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 -0.2032) (xy 0.508 -0.2032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -5692,6 +5705,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "DMG1012T-7"
 		(pin_names
@@ -5837,51 +5851,6 @@
 			)
 		)
 		(symbol "DMG1012T-7_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -5894,9 +5863,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -5918,9 +5898,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -5931,8 +5922,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -5945,31 +5959,7 @@
 		(symbol "DMG1012T-7_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -5993,19 +5983,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -6029,6 +6007,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -6037,6 +6039,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -6050,24 +6064,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -6093,7 +6089,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "DMG2305UX-13"
 		(pin_names
@@ -6239,51 +6254,6 @@
 			)
 		)
 		(symbol "DMG2305UX-13_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -6296,9 +6266,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -6320,9 +6301,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -6333,8 +6325,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -6347,31 +6362,7 @@
 		(symbol "DMG2305UX-13_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -6395,7 +6386,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -6407,7 +6398,19 @@
 			)
 			(polyline
 				(pts
-					(xy 1.524 -0.254) (xy 0.508 -0.254)
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
 				)
 				(stroke
 					(width 0)
@@ -6441,6 +6444,18 @@
 					(type outline)
 				)
 			)
+			(polyline
+				(pts
+					(xy 1.524 -0.254) (xy 0.508 -0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin bidirectional line
 				(at -7.62 -2.54 0)
 				(length 2.54)
@@ -6452,24 +6467,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -6495,7 +6492,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "FDV301N"
 		(pin_names
@@ -6641,51 +6657,6 @@
 			)
 		)
 		(symbol "FDV301N_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -6698,9 +6669,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -6722,9 +6704,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -6735,8 +6728,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -6749,31 +6765,7 @@
 		(symbol "FDV301N_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -6797,19 +6789,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -6833,6 +6813,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -6841,6 +6845,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -6854,24 +6870,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -6897,7 +6895,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "FDV303N"
 		(pin_names
@@ -7043,51 +7060,6 @@
 			)
 		)
 		(symbol "FDV303N_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -7100,9 +7072,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -7124,9 +7107,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -7137,8 +7131,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -7151,31 +7168,7 @@
 		(symbol "FDV303N_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -7199,19 +7192,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -7235,6 +7216,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -7243,6 +7248,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -7256,24 +7273,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -7299,7 +7298,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "FQP27P06"
 		(pin_names
@@ -7436,51 +7454,6 @@
 			)
 		)
 		(symbol "FQP27P06_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -7493,9 +7466,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -7517,9 +7501,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -7530,8 +7525,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -7544,31 +7562,7 @@
 		(symbol "FQP27P06_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -7592,7 +7586,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -7604,7 +7598,19 @@
 			)
 			(polyline
 				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
 				)
 				(stroke
 					(width 0)
@@ -7636,6 +7642,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -7693,6 +7711,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "FQP30N06L"
 		(pin_names
@@ -7829,51 +7848,6 @@
 			)
 		)
 		(symbol "FQP30N06L_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -7886,9 +7860,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -7910,9 +7895,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -7923,8 +7919,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -7937,31 +7956,7 @@
 		(symbol "FQP30N06L_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -7985,19 +7980,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -8021,6 +8004,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -8029,6 +8036,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -8086,6 +8105,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRF510PBF"
 		(pin_names
@@ -8231,51 +8251,6 @@
 			)
 		)
 		(symbol "IRF510PBF_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -8288,9 +8263,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -8312,9 +8298,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -8325,8 +8322,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -8339,31 +8359,7 @@
 		(symbol "IRF510PBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -8387,19 +8383,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -8423,6 +8407,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -8431,6 +8439,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -8488,6 +8508,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRF540NPBF"
 		(pin_names
@@ -8624,6 +8645,18 @@
 			)
 		)
 		(symbol "IRF540NPBF_0_1"
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(circle
 				(center -1.27 0)
 				(radius 3.302)
@@ -8635,9 +8668,45 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 1.397) (xy -2.54 1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(circle
-				(center 0 -1.905)
+				(center 0 1.905)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.397) (xy -2.54 -1.397)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -8657,9 +8726,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -8693,94 +8773,11 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 2.54) (xy 0 1.397) (xy -2.54 1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 		)
 		(symbol "IRF540NPBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -8804,19 +8801,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -8840,6 +8825,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -8848,6 +8857,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -8905,6 +8926,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRF9540NPBF"
 		(pin_names
@@ -9041,6 +9063,18 @@
 			)
 		)
 		(symbol "IRF9540NPBF_0_1"
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(circle
 				(center -1.27 0)
 				(radius 3.302)
@@ -9052,9 +9086,45 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 1.397) (xy -2.54 1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(circle
-				(center 0 -1.905)
+				(center 0 1.905)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.397) (xy -2.54 -1.397)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -9074,9 +9144,20 @@
 					(type outline)
 				)
 			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -9110,94 +9191,11 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 2.54) (xy 0 1.397) (xy -2.54 1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 		)
 		(symbol "IRF9540NPBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -9221,7 +9219,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -9233,7 +9231,19 @@
 			)
 			(polyline
 				(pts
-					(xy 1.397 -0.381) (xy 0.635 -0.381)
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
 				)
 				(stroke
 					(width 0)
@@ -9265,6 +9275,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.397 -0.381) (xy 0.635 -0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -9322,6 +9344,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRLB3034PBF"
 		(pin_names
@@ -9458,6 +9481,18 @@
 			)
 		)
 		(symbol "IRLB3034PBF_0_1"
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(circle
 				(center -1.27 0)
 				(radius 3.302)
@@ -9469,9 +9504,45 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 1.397) (xy -2.54 1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(circle
-				(center 0 -1.905)
+				(center 0 1.905)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.397) (xy -2.54 -1.397)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -9491,9 +9562,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -9527,94 +9609,11 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 2.54) (xy 0 1.397) (xy -2.54 1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 		)
 		(symbol "IRLB3034PBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -9638,19 +9637,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -9674,6 +9661,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -9682,6 +9693,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -9739,6 +9762,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRLB8721PBF"
 		(pin_names
@@ -9875,6 +9899,18 @@
 			)
 		)
 		(symbol "IRLB8721PBF_0_1"
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(circle
 				(center -1.27 0)
 				(radius 3.302)
@@ -9886,9 +9922,45 @@
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 1.397) (xy -2.54 1.397)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(circle
-				(center 0 -1.905)
+				(center 0 1.905)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -1.397) (xy -2.54 -1.397)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -9908,9 +9980,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
 				)
 				(stroke
 					(width 0)
@@ -9944,94 +10027,11 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 2.54) (xy 0 1.397) (xy -2.54 1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 		)
 		(symbol "IRLB8721PBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -10055,19 +10055,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -10091,6 +10079,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -10099,6 +10111,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -10156,6 +10180,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRLML2402TRPBF"
 		(pin_names
@@ -10292,51 +10317,6 @@
 			)
 		)
 		(symbol "IRLML2402TRPBF_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -10349,9 +10329,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -10373,9 +10364,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -10386,8 +10388,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -10400,31 +10425,7 @@
 		(symbol "IRLML2402TRPBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -10448,19 +10449,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -10484,6 +10473,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -10492,6 +10505,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -10505,24 +10530,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10548,7 +10555,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRLML2502TRPBF"
 		(pin_names
@@ -10684,51 +10710,6 @@
 			)
 		)
 		(symbol "IRLML2502TRPBF_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -10741,9 +10722,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -10765,9 +10757,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -10778,8 +10781,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -10792,31 +10818,7 @@
 		(symbol "IRLML2502TRPBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -10840,19 +10842,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -10876,6 +10866,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -10884,6 +10898,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -10897,24 +10923,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -10940,7 +10948,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRLML6344TRPBF"
 		(pin_names
@@ -11077,51 +11104,6 @@
 			)
 		)
 		(symbol "IRLML6344TRPBF_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -11134,9 +11116,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -11158,9 +11151,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -11171,8 +11175,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -11185,31 +11212,7 @@
 		(symbol "IRLML6344TRPBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -11233,19 +11236,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.524 0.508) (xy 0.508 0.508)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -11269,6 +11260,30 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy 1.016 0.508) (xy 0.508 -0.254) (xy 1.524 -0.254) (xy 1.016 0.508)
 				)
 				(stroke
@@ -11277,6 +11292,18 @@
 				)
 				(fill
 					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.524 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
 				)
 			)
 			(pin bidirectional line
@@ -11290,24 +11317,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -11333,7 +11342,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRLML6401TRPBF"
 		(pin_names
@@ -11470,51 +11498,6 @@
 			)
 		)
 		(symbol "IRLML6401TRPBF_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -11527,9 +11510,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -11551,9 +11545,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -11564,8 +11569,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -11578,31 +11606,7 @@
 		(symbol "IRLML6401TRPBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -11626,7 +11630,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -11638,7 +11642,19 @@
 			)
 			(polyline
 				(pts
-					(xy 1.524 -0.254) (xy 0.508 -0.254)
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
 				)
 				(stroke
 					(width 0)
@@ -11672,6 +11688,18 @@
 					(type outline)
 				)
 			)
+			(polyline
+				(pts
+					(xy 1.524 -0.254) (xy 0.508 -0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin bidirectional line
 				(at -7.62 -2.54 0)
 				(length 2.54)
@@ -11683,24 +11711,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -11726,7 +11736,26 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "IRLML6402TRPBF"
 		(pin_names
@@ -11863,51 +11892,6 @@
 			)
 		)
 		(symbol "IRLML6402TRPBF_0_1"
-			(circle
-				(center -1.27 0)
-				(radius 3.302)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(circle
-				(center 0 -1.905)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.397)
-				(radius 0.127)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.397) (xy -2.54 -1.397)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(polyline
 				(pts
 					(xy -5.08 -2.54) (xy -3.048 -2.54) (xy -3.048 1.397)
@@ -11920,9 +11904,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center -1.27 0)
+				(radius 3.302)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
 			(polyline
 				(pts
-					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
 				)
 				(stroke
 					(width 0)
@@ -11944,9 +11939,20 @@
 					(type none)
 				)
 			)
+			(circle
+				(center 0 1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(polyline
 				(pts
-					(xy -0.127 -1.905) (xy 1.016 -1.905) (xy 1.016 1.397) (xy 1.016 1.905) (xy -0.127 1.905)
+					(xy 0 -1.397) (xy -2.54 -1.397)
 				)
 				(stroke
 					(width 0)
@@ -11957,8 +11963,31 @@
 				)
 			)
 			(circle
-				(center 0 1.905)
+				(center 0 -1.397)
 				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 -1.905)
+				(radius 0.127)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0) (xy -2.54 0)
+				)
 				(stroke
 					(width 0)
 					(type default)
@@ -11971,31 +12000,7 @@
 		(symbol "IRLML6402TRPBF_1_1"
 			(polyline
 				(pts
-					(xy -2.54 -1.397) (xy -2.54 -1.905)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.397) (xy -2.54 -0.889)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0) (xy -2.54 -0.508)
+					(xy -2.54 1.905) (xy -2.54 0.889)
 				)
 				(stroke
 					(width 0)
@@ -12019,7 +12024,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 1.905) (xy -2.54 0.889)
+					(xy -2.54 0) (xy -2.54 -0.508)
 				)
 				(stroke
 					(width 0)
@@ -12031,7 +12036,19 @@
 			)
 			(polyline
 				(pts
-					(xy 1.524 -0.2032) (xy 0.508 -0.2032)
+					(xy -2.54 -1.397) (xy -2.54 -0.889)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.397) (xy -2.54 -1.905)
 				)
 				(stroke
 					(width 0)
@@ -12065,6 +12082,18 @@
 					(type outline)
 				)
 			)
+			(polyline
+				(pts
+					(xy 1.524 -0.2032) (xy 0.508 -0.2032)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin bidirectional line
 				(at -7.62 -2.54 0)
 				(length 2.54)
@@ -12076,24 +12105,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "S"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -12119,6 +12130,25 @@
 					)
 				)
 			)
+			(pin bidirectional line
+				(at 0 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 )

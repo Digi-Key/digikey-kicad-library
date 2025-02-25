@@ -1,10 +1,12 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "ALS-PT19-315C_L177_TR8"
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -146,6 +148,18 @@
 		(symbol "ALS-PT19-315C_L177_TR8_0_1"
 			(polyline
 				(pts
+					(xy -7.239 5.842) (xy -4.953 3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -7.239 3.302) (xy -4.953 1.016)
 				)
 				(stroke
@@ -158,7 +172,43 @@
 			)
 			(polyline
 				(pts
-					(xy -7.239 5.842) (xy -4.953 3.556)
+					(xy -4.191 2.794) (xy -5.334 3.302) (xy -4.699 3.937) (xy -4.191 2.794)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.191 0.254) (xy -5.334 0.762) (xy -4.699 1.397) (xy -4.191 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0.762) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -0.762) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -180,52 +230,15 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -1.27 -0.762) (xy 2.54 -2.54)
-				)
+			(circle
+				(center 0 0)
+				(radius 3.175)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 0.762) (xy 2.54 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.191 0.254) (xy -5.334 0.762) (xy -4.699 1.397) (xy -4.191 0.254)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.191 2.794) (xy -5.334 3.302) (xy -4.699 3.937) (xy -4.191 2.794)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
+					(type background)
 				)
 			)
 			(polyline
@@ -238,17 +251,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.175)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -290,10 +292,13 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "LTR-301"
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -435,6 +440,18 @@
 		(symbol "LTR-301_0_1"
 			(polyline
 				(pts
+					(xy -7.239 5.842) (xy -4.953 3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -7.239 3.302) (xy -4.953 1.016)
 				)
 				(stroke
@@ -447,7 +464,43 @@
 			)
 			(polyline
 				(pts
-					(xy -7.239 5.842) (xy -4.953 3.556)
+					(xy -4.191 2.794) (xy -5.334 3.302) (xy -4.699 3.937) (xy -4.191 2.794)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.191 0.254) (xy -5.334 0.762) (xy -4.699 1.397) (xy -4.191 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0.762) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -0.762) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -469,52 +522,15 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -1.27 -0.762) (xy 2.54 -2.54)
-				)
+			(circle
+				(center 0 0)
+				(radius 3.175)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 0.762) (xy 2.54 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.191 0.254) (xy -5.334 0.762) (xy -4.699 1.397) (xy -4.191 0.254)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.191 2.794) (xy -5.334 3.302) (xy -4.699 3.937) (xy -4.191 2.794)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
+					(type background)
 				)
 			)
 			(polyline
@@ -527,17 +543,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.175)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -579,10 +584,13 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "LTR-4206E"
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -724,6 +732,18 @@
 		(symbol "LTR-4206E_0_1"
 			(polyline
 				(pts
+					(xy -7.239 5.842) (xy -4.953 3.556)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -7.239 3.302) (xy -4.953 1.016)
 				)
 				(stroke
@@ -736,7 +756,43 @@
 			)
 			(polyline
 				(pts
-					(xy -7.239 5.842) (xy -4.953 3.556)
+					(xy -4.191 2.794) (xy -5.334 3.302) (xy -4.699 3.937) (xy -4.191 2.794)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.191 0.254) (xy -5.334 0.762) (xy -4.699 1.397) (xy -4.191 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0.762) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -0.762) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -758,52 +814,15 @@
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy -1.27 -0.762) (xy 2.54 -2.54)
-				)
+			(circle
+				(center 0 0)
+				(radius 3.175)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 0.762) (xy 2.54 2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.191 0.254) (xy -5.334 0.762) (xy -4.699 1.397) (xy -4.191 0.254)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.191 2.794) (xy -5.334 3.302) (xy -4.699 3.937) (xy -4.191 2.794)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
+					(type background)
 				)
 			)
 			(polyline
@@ -816,17 +835,6 @@
 				)
 				(fill
 					(type outline)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 3.175)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
 				)
 			)
 		)
@@ -868,10 +876,13 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "TEMT6000X01"
 		(pin_names
-			(offset 0) hide)
+			(offset 0)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1013,18 +1024,6 @@
 		(symbol "TEMT6000X01_0_1"
 			(polyline
 				(pts
-					(xy -7.239 3.302) (xy -4.953 1.016)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy -7.239 5.842) (xy -4.953 3.556)
 				)
 				(stroke
@@ -1037,7 +1036,7 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 -2.54) (xy -1.905 -2.54)
+					(xy -7.239 3.302) (xy -4.953 1.016)
 				)
 				(stroke
 					(width 0)
@@ -1049,19 +1048,31 @@
 			)
 			(polyline
 				(pts
-					(xy -1.27 -1.905) (xy -1.27 1.905)
+					(xy -4.191 2.794) (xy -5.334 3.302) (xy -4.699 3.937) (xy -4.191 2.794)
 				)
 				(stroke
-					(width 0.254)
+					(width 0)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type outline)
 				)
 			)
 			(polyline
 				(pts
-					(xy -1.27 -0.762) (xy 2.54 -2.54)
+					(xy -4.191 0.254) (xy -5.334 0.762) (xy -4.699 1.397) (xy -4.191 0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -2.54) (xy -1.905 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1085,26 +1096,37 @@
 			)
 			(polyline
 				(pts
-					(xy -4.191 0.254) (xy -5.334 0.762) (xy -4.699 1.397) (xy -4.191 0.254)
+					(xy -1.27 -0.762) (xy 2.54 -2.54)
 				)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type outline)
+					(type none)
 				)
 			)
 			(polyline
 				(pts
-					(xy -4.191 2.794) (xy -5.334 3.302) (xy -4.699 3.937) (xy -4.191 2.794)
+					(xy -1.27 -1.905) (xy -1.27 1.905)
 				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 0)
+				(radius 3.175)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type outline)
+					(type background)
 				)
 			)
 			(polyline
@@ -1119,19 +1141,26 @@
 					(type outline)
 				)
 			)
-			(circle
-				(center 0 0)
-				(radius 3.175)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
 		)
 		(symbol "TEMT6000X01_1_1"
+			(pin no_connect line
+				(at -5.08 -2.54 0)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin passive line
 				(at 2.54 5.08 270)
 				(length 2.54)
@@ -1168,24 +1197,7 @@
 					)
 				)
 			)
-			(pin no_connect line
-				(at -5.08 -2.54 0)
-				(length 2.54)
-				(name "NC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 		)
+		(embedded_fonts no)
 	)
 )

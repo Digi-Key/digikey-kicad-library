@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "QRD1114"
 		(pin_names
 			(offset 1.016)
@@ -145,6 +145,18 @@
 			)
 		)
 		(symbol "QRD1114_0_1"
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -2.032 2.54) (xy -2.032 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -3.81 3.81)
 				(end 3.81 -5.08)
@@ -154,17 +166,6 @@
 				)
 				(fill
 					(type background)
-				)
-			)
-			(rectangle
-				(start -2.54 -3.81)
-				(end 2.54 -4.445)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
 				)
 			)
 			(polyline
@@ -181,7 +182,42 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 0.381) (xy -1.524 0.381) (xy -2.032 -0.635) (xy -2.54 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.54 -3.81)
+				(end 2.54 -4.445)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -2.54 -4.318) (xy -2.032 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.635) (xy -2.032 -2.54) (xy -5.08 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -277,7 +313,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.508 -4.445) (xy 1.143 -3.81)
+					(xy 0.508 -3.048) (xy 1.397 -1.778)
 				)
 				(stroke
 					(width 0)
@@ -289,7 +325,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.508 -3.048) (xy 1.397 -1.778)
+					(xy 0.508 -4.445) (xy 1.143 -3.81)
 				)
 				(stroke
 					(width 0)
@@ -349,18 +385,6 @@
 			)
 			(polyline
 				(pts
-					(xy 1.905 -1.27) (xy 3.81 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 1.905 1.905) (xy 1.905 -1.905)
 				)
 				(stroke
@@ -373,7 +397,7 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 -2.54) (xy 5.08 -2.54)
+					(xy 1.905 -1.27) (xy 3.81 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -381,6 +405,18 @@
 				)
 				(fill
 					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.921 -1.524) (xy 2.54 -2.159) (xy 3.302 -2.159) (xy 2.921 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
 				)
 			)
 			(polyline
@@ -409,7 +445,7 @@
 			)
 			(polyline
 				(pts
-					(xy -5.08 2.54) (xy -2.032 2.54) (xy -2.032 0.381)
+					(xy 3.81 -2.54) (xy 5.08 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -417,82 +453,10 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.635) (xy -2.032 -2.54) (xy -5.08 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0.381) (xy -1.524 0.381) (xy -2.032 -0.635) (xy -2.54 0.381)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.921 -1.524) (xy 2.54 -2.159) (xy 3.302 -2.159) (xy 2.921 -1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
 				)
 			)
 		)
 		(symbol "QRD1114_1_1"
-			(pin passive line
-				(at 7.62 2.54 180)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 7.62 -2.54 180)
-				(length 2.54)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin passive line
 				(at -7.62 2.54 0)
 				(length 2.54)
@@ -529,7 +493,44 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "QRE1113"
 		(pin_names
@@ -674,6 +675,18 @@
 			)
 		)
 		(symbol "QRE1113_0_1"
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -2.032 2.54) (xy -2.032 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -3.81 3.81)
 				(end 3.81 -5.08)
@@ -683,17 +696,6 @@
 				)
 				(fill
 					(type background)
-				)
-			)
-			(rectangle
-				(start -2.54 -3.81)
-				(end 2.54 -4.445)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
 				)
 			)
 			(polyline
@@ -710,7 +712,42 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 0.381) (xy -1.524 0.381) (xy -2.032 -0.635) (xy -2.54 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.54 -3.81)
+				(end 2.54 -4.445)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -2.54 -4.318) (xy -2.032 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.635) (xy -2.032 -2.54) (xy -5.08 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -806,7 +843,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.508 -4.445) (xy 1.143 -3.81)
+					(xy 0.508 -3.048) (xy 1.397 -1.778)
 				)
 				(stroke
 					(width 0)
@@ -818,7 +855,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.508 -3.048) (xy 1.397 -1.778)
+					(xy 0.508 -4.445) (xy 1.143 -3.81)
 				)
 				(stroke
 					(width 0)
@@ -878,18 +915,6 @@
 			)
 			(polyline
 				(pts
-					(xy 1.905 -1.27) (xy 3.81 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 1.905 1.905) (xy 1.905 -1.905)
 				)
 				(stroke
@@ -902,7 +927,7 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 -2.54) (xy 5.08 -2.54)
+					(xy 1.905 -1.27) (xy 3.81 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -910,6 +935,18 @@
 				)
 				(fill
 					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.921 -1.524) (xy 2.54 -2.159) (xy 3.302 -2.159) (xy 2.921 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
 				)
 			)
 			(polyline
@@ -938,7 +975,7 @@
 			)
 			(polyline
 				(pts
-					(xy -5.08 2.54) (xy -2.032 2.54) (xy -2.032 0.381)
+					(xy 3.81 -2.54) (xy 5.08 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -946,42 +983,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.635) (xy -2.032 -2.54) (xy -5.08 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0.381) (xy -1.524 0.381) (xy -2.032 -0.635) (xy -2.54 0.381)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.921 -1.524) (xy 2.54 -2.159) (xy 3.302 -2.159) (xy 2.921 -1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
 				)
 			)
 		)
@@ -1059,6 +1060,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "QRE1113GR"
 		(pin_names
@@ -1203,6 +1205,18 @@
 			)
 		)
 		(symbol "QRE1113GR_0_1"
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -2.032 2.54) (xy -2.032 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(rectangle
 				(start -3.81 3.81)
 				(end 3.81 -5.08)
@@ -1212,17 +1226,6 @@
 				)
 				(fill
 					(type background)
-				)
-			)
-			(rectangle
-				(start -2.54 -3.81)
-				(end 2.54 -4.445)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
 				)
 			)
 			(polyline
@@ -1239,7 +1242,42 @@
 			)
 			(polyline
 				(pts
+					(xy -2.54 0.381) (xy -1.524 0.381) (xy -2.032 -0.635) (xy -2.54 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -2.54 -3.81)
+				(end 2.54 -4.445)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
 					(xy -2.54 -4.318) (xy -2.032 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.635) (xy -2.032 -2.54) (xy -5.08 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1335,7 +1373,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.508 -4.445) (xy 1.143 -3.81)
+					(xy 0.508 -3.048) (xy 1.397 -1.778)
 				)
 				(stroke
 					(width 0)
@@ -1347,7 +1385,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0.508 -3.048) (xy 1.397 -1.778)
+					(xy 0.508 -4.445) (xy 1.143 -3.81)
 				)
 				(stroke
 					(width 0)
@@ -1407,18 +1445,6 @@
 			)
 			(polyline
 				(pts
-					(xy 1.905 -1.27) (xy 3.81 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
 					(xy 1.905 1.905) (xy 1.905 -1.905)
 				)
 				(stroke
@@ -1431,7 +1457,7 @@
 			)
 			(polyline
 				(pts
-					(xy 3.81 -2.54) (xy 5.08 -2.54)
+					(xy 1.905 -1.27) (xy 3.81 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1439,6 +1465,18 @@
 				)
 				(fill
 					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.921 -1.524) (xy 2.54 -2.159) (xy 3.302 -2.159) (xy 2.921 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
 				)
 			)
 			(polyline
@@ -1467,7 +1505,7 @@
 			)
 			(polyline
 				(pts
-					(xy -5.08 2.54) (xy -2.032 2.54) (xy -2.032 0.381)
+					(xy 3.81 -2.54) (xy 5.08 -2.54)
 				)
 				(stroke
 					(width 0)
@@ -1475,42 +1513,6 @@
 				)
 				(fill
 					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.032 -0.635) (xy -2.032 -2.54) (xy -5.08 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 0.381) (xy -1.524 0.381) (xy -2.032 -0.635) (xy -2.54 0.381)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.921 -1.524) (xy 2.54 -2.159) (xy 3.302 -2.159) (xy 2.921 -1.524)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
 				)
 			)
 		)
@@ -1588,5 +1590,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )

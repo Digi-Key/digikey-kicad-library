@@ -1,7 +1,7 @@
 (kicad_symbol_lib
-	(version 20231120)
+	(version 20241209)
 	(generator "kicad_symbol_editor")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(symbol "1508-0-57-15-00-00-03-0"
 		(pin_names
 			(offset 1.016)
@@ -178,11 +178,16 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5000"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -356,11 +361,16 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5001"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -534,11 +544,16 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5002"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -712,11 +727,16 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5011"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -890,11 +910,16 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5015"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1068,11 +1093,16 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5016"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1246,11 +1276,16 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5017"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1424,11 +1459,16 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "5029"
-		(pin_numbers hide)
+		(pin_numbers
+			(hide yes)
+		)
 		(pin_names
-			(offset 1.016) hide)
+			(offset 1.016)
+			(hide yes)
+		)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1602,6 +1642,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "RCT-0C"
 		(pin_names
@@ -1779,6 +1820,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "RCU-0C"
 		(pin_names
@@ -1956,6 +1998,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "RCW-0C"
 		(pin_names
@@ -2131,6 +2174,7 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 	(symbol "S1751-46R"
 		(pin_names
@@ -2308,5 +2352,6 @@
 				)
 			)
 		)
+		(embedded_fonts no)
 	)
 )
