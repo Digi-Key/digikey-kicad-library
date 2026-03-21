@@ -1,5 +1,5 @@
 docker:
-	docker run -v .:/repo --rm -it kicad/kicad:9.0 bash
+	docker run -v .:/repo --rm -it kicad/kicad:10.0 bash
 
 update-footprints:
 	kicad-cli fp upgrade digikey-footprints.pretty
