@@ -1,7 +1,7 @@
 (footprint "Switch_Tactile_THT_B3F-1xxx"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "http://www.omron.com/ecb/products/pdf/en-b3f.pdf")
 	(property "Reference" "REF**"
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start 0.1512 2.2606)
 		(end 0.1512 1.3606)

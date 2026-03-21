@@ -1,7 +1,7 @@
 (footprint "TSSOP-14_W4.4mm"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "http://pdfserv.maximintegrated.com/land_patterns/90-0113.PDF")
 	(property "Reference" "REF**"
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.6 -2.3)
 		(end -2.6 -1.925)

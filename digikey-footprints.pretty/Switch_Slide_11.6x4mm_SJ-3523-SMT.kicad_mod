@@ -1,7 +1,7 @@
 (footprint "Switch_Slide_11.6x4mm_SJ-3523-SMT"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 3.375 -5.975 0)
@@ -52,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -6.125 -3.125)
 		(end -6.125 -2.55)

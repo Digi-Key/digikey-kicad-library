@@ -1,7 +1,7 @@
 (footprint "Switch_Tactile_SMD_4.5x4.5mm_TL3315NF160Q"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "http://spec_sheets.e-switch.com/specs/P010337.pdf")
 	(property "Reference" "REF**"
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.4 0)
 		(end -2.4 -0.6)

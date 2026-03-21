@@ -1,7 +1,7 @@
 (footprint "Oscillator_MEMS_SIT1533AI-H4-DCC-32.768E"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "https://www.sitime.com/products/datasheets/sit1533/SiT1533-datasheet.pdf")
 	(property "Reference" "REF**"
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -1.1 -0.4)
 		(end -1.1 -0.2)

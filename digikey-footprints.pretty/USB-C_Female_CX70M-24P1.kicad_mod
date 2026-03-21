@@ -1,7 +1,7 @@
 (footprint "USB-C_Female_CX70M-24P1"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -2.99 0)
@@ -52,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -5.8 0.9)
 		(end -5.8 3.3)
@@ -215,18 +216,6 @@
 		)
 	)
 	(fp_text user "PCB cut-out"
-		(at 4.064 3.556 270)
-		(unlocked yes)
-		(layer "Cmts.User")
-		(uuid "2b23458b-e9fa-464f-a27f-bf2539395a3e")
-		(effects
-			(font
-				(size 0.4 0.4)
-				(thickness 0.08)
-			)
-		)
-	)
-	(fp_text user "PCB cut-out"
 		(at -4.064 3.556 90)
 		(unlocked yes)
 		(layer "Cmts.User")
@@ -239,10 +228,9 @@
 		)
 	)
 	(fp_text user "PCB cut-out"
-		(at 6.604 7.62 0)
-		(unlocked yes)
+		(at 0 1.016 0)
 		(layer "Cmts.User")
-		(uuid "dd02473b-5e50-4869-8ac0-b2f38659b9ec")
+		(uuid "e6207c4f-93d7-4034-ab76-d7bd4806e8f4")
 		(effects
 			(font
 				(size 0.4 0.4)
@@ -251,9 +239,22 @@
 		)
 	)
 	(fp_text user "PCB cut-out"
-		(at 0 1.016 0)
+		(at 4.064 3.556 270)
+		(unlocked yes)
 		(layer "Cmts.User")
-		(uuid "e6207c4f-93d7-4034-ab76-d7bd4806e8f4")
+		(uuid "2b23458b-e9fa-464f-a27f-bf2539395a3e")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.08)
+			)
+		)
+	)
+	(fp_text user "PCB cut-out"
+		(at 6.604 7.62 0)
+		(unlocked yes)
+		(layer "Cmts.User")
+		(uuid "dd02473b-5e50-4869-8ac0-b2f38659b9ec")
 		(effects
 			(font
 				(size 0.4 0.4)

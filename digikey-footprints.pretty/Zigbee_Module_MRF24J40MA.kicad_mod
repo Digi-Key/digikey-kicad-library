@@ -1,7 +1,7 @@
 (footprint "Zigbee_Module_MRF24J40MA"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "http://ww1.microchip.com/downloads/en/DeviceDoc/70329b.pdf")
 	(property "Reference" "REF**"
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -9 -13.1)
 		(end -9 -12.8)

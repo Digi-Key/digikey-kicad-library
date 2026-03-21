@@ -1,7 +1,7 @@
 (footprint "USB_Male_A_UP2-AH-1-TH"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "http://www.cui.com/product/resource/up2-ah-th.pdf")
 	(property "Reference" "REF**"
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -6.125 1.8)
 		(end -6.125 3.575)

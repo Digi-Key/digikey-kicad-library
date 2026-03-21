@@ -1,7 +1,7 @@
 (footprint "USB_Micro_B_Female_0473460001"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(descr "http://www.molex.com/pdm_docs/sd/473460001_sd.pdf")
 	(property "Reference" "REF**"
@@ -53,6 +53,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -4 -1.7)
 		(end -4 -1.2)

@@ -1,7 +1,7 @@
 (footprint "Test_Point_2.67x1.02mm"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0.01 -4.69 0)
@@ -52,6 +52,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(pad "1" smd rect
 		(at 0 0)
 		(size 2.67 1.02)
