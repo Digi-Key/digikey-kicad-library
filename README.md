@@ -4,6 +4,7 @@
 * [v7](https://github.com/IamPhytan/digikey-kicad-library/tree/v7)
 * [v8](https://github.com/IamPhytan/digikey-kicad-library/tree/v8)
 * [v9](https://github.com/IamPhytan/digikey-kicad-library/tree/v9)
+* [v10](https://github.com/IamPhytan/digikey-kicad-library/tree/v10)
 
 :warning: :warning: :warning: :warning: :warning: :warning: :warning: :warning:
 
